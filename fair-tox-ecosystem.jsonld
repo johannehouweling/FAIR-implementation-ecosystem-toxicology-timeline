@@ -249,8 +249,8 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, sub-domains and relations.",
- "version": "1.2.3",
- "dateModified": "2026-11-14",
+ "version": "1.3.0",
+ "dateModified": "2026-12-07",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
   "@type": "schema:CreativeWork",
@@ -573,7 +573,7 @@
  ],
  "sources": {
   "fairsharing": {
-   "retrieved": "2026-11-23",
+   "retrieved": "2026-12-07",
    "members": 74
   },
   "fip": {
@@ -585,7 +585,7 @@
     "fic": "http://purl.org/np/RAoZsfUhNx4sYz-IXfsp1xPBH1-YgTGtHpp3BbMQtWHJg#PARCToxicology",
     "created": "2026-09-07T12:48:22Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-11-24",
+    "retrieved": "2026-12-11",
     "declarations": 74,
     "noChoice": [
      "A1.2-MD",
@@ -616,7 +616,7 @@
     "fic": "http://purl.org/np/RAgsbUg4xWCe6Jgjm6aDAiHiRqb4U6PYbrRvqO3PrDxTk#FAIR-AOPs",
     "created": "2025-07-14T13:50:02Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-11-24",
+    "retrieved": "2026-12-11",
     "declarations": 13,
     "noChoice": [
      "A1.2-D",
@@ -795,7 +795,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -890,7 +890,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -930,6 +930,12 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "In silico research"
+    }
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "uses"
     }
    ]
   },
@@ -1380,12 +1386,20 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://w3id.org/fair-tox/dataset#aop_ec",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://w3id.org/fair-tox/dataset#aop_wiki_id",
      "hadRole": "implements"
     },
     {
      "relation": "https://w3id.org/fair-tox/dataset#aopdevhandbook",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://w3id.org/fair-tox/dataset#aopxml",
+     "hadRole": "related_to"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.1x53qk",
@@ -1650,7 +1664,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -1741,6 +1755,18 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.5hc8vt",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.a55z32",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.dj8nt8",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.x964fb",
      "hadRole": "implements"
     }
@@ -1811,7 +1837,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2006,7 +2032,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2222,7 +2248,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2310,7 +2336,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2404,7 +2430,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2474,7 +2500,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2544,7 +2570,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2622,7 +2648,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -2980,7 +3006,7 @@
       3680
      ]
     ],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3048,7 +3074,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3116,7 +3142,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3182,7 +3208,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3253,6 +3279,12 @@
    "fsr": [
     "https://fairsharing.org/10.25504/FAIRsharing.ewjdq6"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6k0kwd",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAIEddMk35yBXzhpofShL4jT1Oh1FcLowkm5gdDRsE4Lk"
    ],
@@ -3300,7 +3332,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3400,7 +3432,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3483,7 +3515,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3572,7 +3604,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3637,7 +3669,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3790,7 +3822,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3865,7 +3897,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -3949,7 +3981,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4043,7 +4075,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4205,7 +4237,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4355,7 +4387,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4445,7 +4477,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4541,7 +4573,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4617,6 +4649,12 @@
     "I2",
     "I3"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 1004,
     "doi": "10.25504/FAIRsharing.j9y503",
@@ -4669,7 +4707,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4764,7 +4802,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -4890,7 +4928,7 @@
       1537
      ]
     ],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -5017,7 +5055,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -5107,7 +5145,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -5448,7 +5486,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -5573,7 +5611,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -5693,7 +5731,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6000,7 +6038,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6147,7 +6185,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6232,7 +6270,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6351,7 +6389,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6453,7 +6491,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6531,7 +6569,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6712,7 +6750,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6827,7 +6865,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -6927,7 +6965,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -7004,7 +7042,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -7134,6 +7172,10 @@
    "qualifiedRelation": [
     {
      "relation": "https://w3id.org/fair-tox/dataset#aopwiki",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://w3id.org/fair-tox/dataset#aopxml",
      "hadRole": "related_to"
     },
     {
@@ -7296,6 +7338,12 @@
     "F1",
     "F4"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
+     "hadRole": "implements"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAh1KgCtPkz5xcVCwFJ-4K9uaak7Egh3M1CC1Fx2Gx-nQ"
    ],
@@ -7383,7 +7431,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -7615,7 +7663,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -7815,7 +7863,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -7933,7 +7981,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -7999,12 +8047,24 @@
      "hadRole": "extends"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "extends"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
      "hadRole": "extends"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.azqskx",
+     "hadRole": "extends"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.j9y503",
@@ -8043,7 +8103,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -8194,7 +8254,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -8312,7 +8372,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -8397,7 +8457,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -8571,7 +8631,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -8711,7 +8771,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -8913,7 +8973,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -9194,7 +9254,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -9336,7 +9396,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -9440,7 +9500,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -9606,7 +9666,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -9717,7 +9777,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -9797,7 +9857,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -10118,7 +10178,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -10288,7 +10348,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -10356,7 +10416,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -10492,7 +10552,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -10574,7 +10634,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -10967,7 +11027,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11084,7 +11144,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11335,7 +11395,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11432,7 +11492,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11491,6 +11551,12 @@
    "principles": [
     "I2"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 741,
     "doi": "10.25504/FAIRsharing.amcv1e",
@@ -11527,7 +11593,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11633,7 +11699,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11708,7 +11774,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11793,7 +11859,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -11888,7 +11954,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12004,7 +12070,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12093,7 +12159,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12226,7 +12292,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12309,7 +12375,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12393,7 +12459,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12573,7 +12639,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12673,8 +12739,24 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "profiles"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "profiles"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.ak8p5g",
      "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "profiles"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qnkw45",
+     "hadRole": "profiles"
     }
    ],
    "fsrNanopublication": [
@@ -12748,7 +12830,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -12899,7 +12981,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13105,7 +13187,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13200,7 +13282,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13278,7 +13360,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13286,7 +13368,7 @@
    "identifier": "https://w3id.org/fair-tox/dataset#kherroubi",
    "schemaType": "schema:CreativeWork",
    "key": "kherroubi",
-   "name": "Best practices for computational model sharing (Kherroubi Garcia et al.)",
+   "name": "Best practices for computational model sharing",
    "fairsharingType": "Standard: principle",
    "fsrType": [
     "https://w3id.org/fair/fip/terms/FAIR-Practice"
@@ -13442,7 +13524,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13566,7 +13648,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13731,7 +13813,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13846,7 +13928,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -13935,7 +14017,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14037,7 +14119,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14134,6 +14216,12 @@
    "principles": [
     "F4"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "implements"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAdu_Z_Mi1pyQ6U7CjAbSBmiYIHoFg-xHrGbZvX1jMjNc"
    ],
@@ -14213,7 +14301,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14316,6 +14404,12 @@
    "principles": [
     "F2"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 96,
     "doi": "10.25504/FAIRsharing.32b10v",
@@ -14396,7 +14490,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14458,6 +14552,12 @@
      "hadRole": "Wet-lab research"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 1111,
     "doi": "10.25504/FAIRsharing.wYScsE",
@@ -14486,7 +14586,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14575,6 +14675,16 @@
    "declaredIn": [
     "https://w3id.org/fair-tox/dataset#parcfip"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAfn_vTG7TpGD_DRcTHVywoxwpBQusULqlkwz1W0lc0Ms"
    ],
@@ -14646,7 +14756,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14766,7 +14876,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14899,7 +15009,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -14986,7 +15096,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -15204,7 +15314,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -15399,7 +15509,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -15596,7 +15706,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -15748,7 +15858,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -15822,7 +15932,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -16044,7 +16154,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -16169,6 +16279,14 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#rodaf",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6k0kwd",
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -16246,7 +16364,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -16367,7 +16485,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -16542,7 +16660,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -16616,7 +16734,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -16697,7 +16815,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -17424,7 +17542,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -17596,7 +17714,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -17827,7 +17945,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -17955,7 +18073,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -18051,7 +18169,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -18270,7 +18388,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -18343,7 +18461,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -18479,7 +18597,7 @@
       5708
      ]
     ],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -18761,7 +18879,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -18897,7 +19015,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19059,7 +19177,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19130,7 +19248,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19253,7 +19371,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19418,7 +19536,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19511,7 +19629,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19602,7 +19720,7 @@
     "abbreviation": "SPIN",
     "registry": "Database",
     "recordType": "repository",
-    "status": "ready",
+    "status": "deprecated",
     "yearCreation": 2000,
     "homepage": "http://spin2000.net/",
     "subjects": [
@@ -19619,7 +19737,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19782,7 +19900,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -19885,7 +20003,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -20088,7 +20206,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -20591,7 +20709,7 @@
       7183
      ]
     ],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    },
    "resource": [
     "https://doi.org/10.25504/FAIRsharing.1x53qk",
@@ -20809,7 +20927,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -21084,7 +21202,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -21302,7 +21420,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -21415,7 +21533,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -21489,7 +21607,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -21609,7 +21727,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -21732,7 +21850,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   },
   {
@@ -21801,7 +21919,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-11-23"
+    "retrieved": "2026-12-07"
    }
   }
  ],
@@ -21891,7 +22009,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-11-24",
+ "datePublished": "2026-12-08",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -22077,7 +22195,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "28241f38349296edb167716c23977392aef7cff6f245582d1f8a21eab3743b31"
+    "checksumValue": "06073b4fb9cdca663293de95a21f401bf45054e84b8faad190419b5f98a48466"
    }
   },
   {
@@ -22088,7 +22206,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "f09ae982415176e41604288857f0c1d13f793f38341f77060c2f0bc79f6ec3f9"
+    "checksumValue": "273a1a253ec4362d002fa3fafc48e6eda7ec8191920404231778e92fd97cde21"
    }
   },
   {
@@ -22099,7 +22217,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "946abfc9b240668443ad10667e0d8272aed43ad04b3f8acce58adefb8f3051cb"
+    "checksumValue": "dafdb2882ca96c98dfceb09bc34086fe4919e5568c6295ec115e6054bafd7842"
    }
   }
  ],
@@ -22122,6 +22240,6 @@
     "name": "ELIXIR"
    }
   },
-  "sdDatePublished": "2026-11-14"
+  "sdDatePublished": "2026-12-07"
  }
 }

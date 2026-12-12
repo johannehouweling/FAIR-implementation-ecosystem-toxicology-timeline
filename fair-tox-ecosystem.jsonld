@@ -249,7 +249,7 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, sub-domains and relations.",
- "version": "1.3.1",
+ "version": "1.3.2",
  "dateModified": "2026-12-07",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -22217,7 +22217,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "e6a2d186e66265ffb1ceaf06e46644164e9b528f59b61b8170298539a321704e"
+    "checksumValue": "1e7bb09834c7f201af498bb416a9b85bd336135fc49d37607c1757938f14472b"
    }
   }
  ],

@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="name" aria-describedby="description">
+  <title id="name">Icon for the FAIR implementation ecosystem for toxicology by the ELIXIR Toxicology Community</title>
+  <desc id="description">A light tree with sage, moss and eucalyptus leaves bears four colorful resource symbols. A larger orange diamond bearing the community figure hangs below the right branch.</desc>
+  <defs>
+    <path id="blade" d="M0 0C5-8 15-8 24-4C19 3 10 9 0 0Z"/>
+    <path id="oval" d="M0 0C5-7 15-10 24-5C21 2 10 8 0 0Z"/>
+  </defs>
+  <g id="rear-sprays">
+    <!-- Lower sprays spread beyond the left scaffold. -->
+    <g>
+      <path d="M113 144C91 145 69 164 43 161" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#8cab90" transform="translate(105.1 145.1) rotate(238.9) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(95.1 148.0) rotate(109.7) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(82.9 152.6) rotate(216.3) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(71.8 156.8) rotate(110.0) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(55.2 160.9) rotate(221.1) scale(0.83 1.20)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(43.0 161.0) rotate(-177.4) scale(0.96 1.30)"/>
+    </g>
+    <!-- Lower right shoulder. -->
+    <g>
+      <path d="M228 122C246 133 268 143 286 136" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(236.9 127.1) rotate(88.3) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#bdd2bd" transform="translate(248.6 132.7) rotate(-42.5) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(260.0 136.6) rotate(71.2) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#ced9b0" transform="translate(273.6 138.3) rotate(-48.9) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#a0bca5" transform="translate(286.0 136.0) rotate(-17.3) scale(0.83 1.20)"/>
+    </g>
+    <!-- Inner fork, left. -->
+    <g>
+      <path d="M121 102C104 102 77 104 57 96" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#799e85" transform="translate(111.5 102.1) rotate(109.0) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(102.2 102.2) rotate(233.9) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(87.4 101.9) rotate(-233.6) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(71.7 100.1) rotate(-121.8) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(57.0 96.0) rotate(-164.2) scale(0.96 1.30)"/>
+    </g>
+    <!-- Tall central leader. -->
+    <g>
+      <path d="M150 92C144 68 141 43 145 28" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#8cab90" transform="translate(148.0 83.3) rotate(-31.2) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(145.9 72.6) rotate(-150.8) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(144.1 60.0) rotate(-38.3) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(143.3 49.5) rotate(-143.3) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(143.6 35.9) rotate(-36.1) scale(0.83 1.20)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(145.0 28.0) rotate(-78.1) scale(0.79 1.11)"/>
+    </g>
+    <!-- Back of the high right crown. -->
+    <g>
+      <path d="M201 90C198 71 201 49 211 32" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(200.0 80.7) rotate(-33.1) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#bdd2bd" transform="translate(200.1 68.7) rotate(-150.9) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(201.7 57.3) rotate(-21.9) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#ced9b0" transform="translate(205.4 43.9) rotate(-117.7) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(211.0 32.0) rotate(-65.5) scale(0.88 1.20)"/>
+    </g>
+    <!-- Outer right leader. -->
+    <g>
+      <path d="M255 92C259 68 259 50 249 41" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(256.7 79.6) rotate(-142.8) scale(1.04 1.30)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(257.4 70.9) rotate(-28.6) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#8cab90" transform="translate(257.3 61.4) rotate(-146.5) scale(1.04 1.30)"/>
+      <use href="#blade" fill="#bdd2bd" transform="translate(255.7 52.3) rotate(-58.3) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(253.3 46.4) rotate(-165.5) scale(0.88 1.11)"/>
+      <use href="#blade" fill="#ced9b0" transform="translate(249.0 41.0) rotate(-135.0) scale(0.75 1.20)"/>
+    </g>
+    <!-- Center, above the lower fork. -->
+    <g>
+      <path d="M161 150C176 137 184 124 192 113" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#8cab90" transform="translate(166.1 145.3) rotate(27.0) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(171.8 139.5) rotate(-98.6) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(177.6 132.6) rotate(6.8) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(182.2 126.7) rotate(-104.5) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(188.1 118.4) rotate(-6.8) scale(0.83 1.20)"/>
+      <use href="#blade" fill="#bdd2bd" transform="translate(192.0 113.0) rotate(-50.0) scale(0.79 1.11)"/>
+    </g>
+  </g>
+  <!-- Tapered trunk, spreading roots and main branches. -->
+  <g fill="#edf1fa">
+    <path d="M105 286c25-9 36-22 42-48 6-24 3-48-2-74-5-28-1-60 15-91 5-10 12-19 22-29-16 22-27 51-28 78-1 26 8 49 9 76 2 31-3 57 15 73 10 9 25 14 42 17-19 0-33-3-45-9-10-6-18-11-24-11-7 0-15 4-24 8-8 4-15 7-22 10z"/>
+    <path d="M148 179c-15-25-38-36-59-44-28-11-42-24-53-46 12 17 30 29 57 38 25 9 45 20 56 35zm2-34c-8-23-18-36-36-51-16-13-26-28-31-45 8 16 20 29 36 40 16 11 26 22 33 41zm4 21c15-20 43-29 63-39 26-14 43-33 51-57-4 25-22 48-47 63-26 16-51 23-66 45zm0-34c12-23 27-33 46-43 17-9 28-20 37-38-5 19-16 32-34 43-19 12-37 22-48 48z"/>
+    <path d="M145 248c-22 15-38 9-62 18-14 5-23 13-29 22 10-7 19-12 31-15 18-5 38-2 52-9-19 15-41 16-56 32 21-10 42-11 59-26zm17 6c13 5 22 2 39 4 20 2 33 10 43 25-14-11-29-17-45-18-12-1-17 1-23 0 16 13 39 16 48 30-17-10-36-13-50-23z"/>
+  </g>
+  <!-- Finer branches, including the short stem that carries the community ornament. -->
+  <g fill="none" stroke="#edf1fa" stroke-linecap="round">
+    <path stroke-width="3" d="M91 130c-13-14-15-30-13-43m-10 31c-16 0-28 2-40 11m86-37c-12-2-21-6-28-14m39 24c2-16-2-34-11-46m42 61c-5-18-9-32-5-49m51 25c17-2 28-1 43-7M214 133c-3 8-1 16 0 24M236 116c16-1 29-5 40-14m-14-20c-1-10-2-17-5-23"/>
+    <path stroke-width="2.4" d="M75 270c-9 1-16-1-23-4m49 18c-11 0-20 2-26 5m143-20c14 0 23 3 30 10m-44 6c8-1 15 0 22 4m-76-21c-4 12-10 19-20 26m24-20c4 11 12 18 23 23"/>
+  </g>
+  <g id="front-sprays">
+    <!-- Inside the eastern fork. -->
+    <g>
+      <path d="M207 135C210 125 213 115 220 108" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#8cab90" transform="translate(209.0 128.4) rotate(-119.0) scale(0.79 1.20)"/>
+      <use href="#oval" fill="#bdd2bd" transform="translate(212.4 119.5) rotate(-11.8) scale(0.92 1.30)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(220.0 108.0) rotate(-37.0) scale(0.79 1.11)"/>
+    </g>
+    <!-- Low bough to the left. -->
+    <g>
+      <path d="M115 142C99 157 88 169 79 177" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#799e85" transform="translate(107.3 149.4) rotate(65.9) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(101.1 155.4) rotate(189.3) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(93.0 163.5) rotate(78.0) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(85.6 170.9) rotate(183.8) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(79.0 177.0) rotate(144.4) scale(0.79 1.11)"/>
+    </g>
+    <!-- Western tip. -->
+    <g>
+      <path d="M65 121C52 115 34 105 25 92" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(58.4 117.8) rotate(-93.0) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#bdd2bd" transform="translate(49.7 113.0) rotate(-214.4) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(41.3 107.6) rotate(-87.7) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#ced9b0" transform="translate(32.1 100.1) rotate(-184.6) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#a0bca5" transform="translate(25.0 92.0) rotate(-130.7) scale(0.79 1.20)"/>
+    </g>
+    <!-- Ascending left bough. -->
+    <g>
+      <path d="M80 126C77 109 76 91 69 78" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(78.5 116.8) rotate(-157.4) scale(1.04 1.30)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(77.5 109.6) rotate(-39.5) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#8cab90" transform="translate(76.1 101.0) rotate(-152.1) scale(1.04 1.30)"/>
+      <use href="#blade" fill="#bdd2bd" transform="translate(74.1 91.8) rotate(-56.3) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(72.1 85.0) rotate(-155.7) scale(0.88 1.11)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(69.0 78.0) rotate(-115.3) scale(0.92 1.20)"/>
+    </g>
+    <!-- Left shoulder. -->
+    <g>
+      <path d="M83 107C74 76 54 71 48 61" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#799e85" transform="translate(77.6 93.3) rotate(-187.5) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(71.8 84.2) rotate(-73.6) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(62.7 74.6) rotate(-195.7) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(54.1 67.5) rotate(-92.0) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(48.0 61.0) rotate(-123.0) scale(0.83 1.20)"/>
+    </g>
+    <!-- Higher left growth. -->
+    <g>
+      <path d="M119 88C121 63 112 48 107 33" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(119.2 76.7) rotate(-32.9) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#bdd2bd" transform="translate(117.6 64.4) rotate(-166.8) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(114.8 54.2) rotate(-51.1) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#ced9b0" transform="translate(110.7 43.0) rotate(-159.3) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(107.0 33.0) rotate(-104.4) scale(0.92 1.11)"/>
+    </g>
+    <!-- Young growth below the top ornament. -->
+    <g>
+      <path d="M157 111C159 89 171 70 180 58" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#799e85" transform="translate(158.8 100.1) rotate(-146.5) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(161.6 90.9) rotate(-16.2) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(166.9 78.6) rotate(-119.9) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(173.5 67.3) rotate(-9.1) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#a0bca5" transform="translate(180.0 58.0) rotate(-48.1) scale(0.71 1.11)"/>
+    </g>
+    <!-- Upper fork. -->
+    <g>
+      <path d="M183 105C183 92 184 80 179 65" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#b3c294" transform="translate(183.1 95.8) rotate(-153.7) scale(0.83 1.20)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(182.8 84.6) rotate(-48.0) scale(0.88 1.20)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(181.8 76.2) rotate(-154.7) scale(0.67 1.02)"/>
+      <use href="#blade" fill="#799e85" transform="translate(179.0 65.0) rotate(-97.4) scale(0.67 1.02)"/>
+    </g>
+    <!-- Right crown. -->
+    <g>
+      <path d="M201 94C222 84 236 66 237 48" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#799e85" transform="translate(211.1 88.2) rotate(-104.1) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#8cab90" transform="translate(218.8 82.2) rotate(12.0) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(228.0 72.1) rotate(-111.4) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(234.3 60.3) rotate(-21.2) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#a0bca5" transform="translate(237.0 48.0) rotate(-83.8) scale(0.88 1.20)"/>
+    </g>
+    <!-- Eastern tip. -->
+    <g>
+      <path d="M245 114C267 110 282 99 291 85" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#8cab90" transform="translate(252.6 112.3) rotate(55.5) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(261.3 109.3) rotate(-73.3) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(270.5 104.7) rotate(27.2) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#b3c294" transform="translate(277.7 99.8) rotate(-89.6) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#ced9b0" transform="translate(286.2 91.5) rotate(-1.8) scale(0.83 1.20)"/>
+      <use href="#blade" fill="#8cab90" transform="translate(291.0 85.0) rotate(-62.3) scale(0.75 1.02)"/>
+    </g>
+    <!-- A hanging spray below the eastern bough. -->
+    <g>
+      <path d="M224 129C237 141 242 156 250 164" fill="none" stroke="#829b87" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(230.3 135.7) rotate(-8.4) scale(1.04 1.30)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(234.4 141.1) rotate(114.1) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#8cab90" transform="translate(238.6 147.6) rotate(6.1) scale(1.04 1.30)"/>
+      <use href="#blade" fill="#bdd2bd" transform="translate(242.9 154.5) rotate(105.8) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#b3c294" transform="translate(246.1 159.4) rotate(8.1) scale(0.88 1.11)"/>
+      <use href="#blade" fill="#a0bca5" transform="translate(250.0 164.0) rotate(50.0) scale(0.75 1.11)"/>
+    </g>
+  </g>
+  <!-- The canopy has one bold tip for each resource lane. -->
+  <circle cx="28" cy="130" r="17" fill="#1baf7a"/>
+  <path d="M82 24l19 31H63z" fill="#eb6834"/>
+  <rect x="167" y="25" width="31" height="31" rx="4" fill="#a798ff"/>
+  <path d="M270 48l21 21-21 21-21-21z" fill="#ed8bd0"/>
+  <!-- Original ELIXIR Toxicology Community figure, carried by an orange diamond ornament. -->
+  <g transform="translate(214 197) scale(1.74)">
+    <path d="M0-23 23 0 0 23-23 0z" fill="#f47d20"/>
+    <g fill="#172642" transform="scale(.347) translate(-98.3 -98.3)">
+      <path d="M80.65,99c1.06-1.4,1.88-3.69,3.22-4,6.65-1.79,6.32-4.89,4-10.66a40.34,40.34,0,0,1-2.7-18.48c.74-6.7,7.58-10.64,13.73-10,5.83.6,12.49,6.89,12.21,13.06a44.74,44.74,0,0,1-3.79,16.53c-2.69,5.76-2.11,8.37,4.25,9.63,1.75.35,3.19,2.2,4.77,3.36l.15-.06-15.13,6.3c-.84-6.31-1.62-12.2-2.41-18.08l-1.33.06c-.59,5.37-1.19,10.74-2,17.81L80.43,98.77Z"/>
+      <path d="M82.92,98.72a24.19,24.19,0,0,0,2.88,2.93c3,2.17,6,4.21,12.21,9L87.39,119c11.21-3.93,11.27-3.94,12.52,9.29.3,3.2,0,6.45,0,11.37-2.77-2.55-4.57-4.09-6.25-5.76-6.63-6.64-13-13.49-19.9-19.9-3.79-3.55-5-7.85-2.71-11.81,2.47-4.24,7.1-5.64,12.06-3.26Z"/>
+      <path d="M115.63,98.72a25,25,0,0,1-2.89,2.93c-2.95,2.17-6,4.21-12.2,9q5.29,4.19,10.61,8.35c-11.2-3.93-11.27-3.94-12.52,9.29-.3,3.2,0,6.45,0,11.37,2.78-2.55,4.58-4.09,6.25-5.76,6.63-6.64,13.06-13.49,19.9-19.9,3.79-3.55,5-7.85,2.71-11.81-2.47-4.24-7.09-5.64-12-3.26Z"/>
+    </g>
+  </g>
+</svg>

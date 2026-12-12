@@ -249,7 +249,7 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, sub-domains and relations.",
- "version": "1.4.0",
+ "version": "1.5.0",
  "dateModified": "2026-12-07",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -21955,7 +21955,7 @@
    "@type": "schema:MonetaryGrant",
    "name": "Virtual Human Platform for Safety Assessment (VHP4Safety)",
    "identifier": {
-    "@value": "NWA-ORC 1292.19.272"
+    "@value": "NWA.1292.19.272"
    },
    "funder": {
     "@id": "https://ror.org/04jsz6e67",
@@ -22217,7 +22217,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "3a58164386e5554227467050e263cb218447bf574b06b70f0a4198cdfc08dcd5"
+    "checksumValue": "da2d3c9893c5088088212155fc92b9a4f0c47650e67e5b0ee1ea96f36d91398f"
    }
   }
  ],

@@ -1,0 +1,563 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="name" aria-describedby="description">
+  <title id="name">Icon for the FAIR implementation ecosystem for toxicology by the ELIXIR Toxicology Community</title>
+  <desc id="description">A gust carries fallen copper leaves away. Snow settles on the bare tree and beside the roots. A child walks in from the left, writes ELIXIR letter by letter with a twig, then traces the orange helix and leaves to the right. The drawing melts with the last snow. Only then do buds swell, leaves return and a bee visit the low left blossom.</desc>
+  <style>
+    /* Each leaf keeps its original summer fill. The two extra inks vary by species of tint. */
+    use[fill="#547560"] { --autumn: #ad603d; --spring: #97ab80; }
+    use[fill="#a1ae89"] { --autumn: #d4ae64; --spring: #c7cf98; }
+    use[fill="#668673"] { --autumn: #bd7c49; --spring: #aad0a4; }
+    use[fill="#7e916d"] { --autumn: #c29649; --spring: #b4c58d; }
+    use[fill="#8caa95"] { --autumn: #cd925f; --spring: #bed2a8; }
+    use[fill="#406653"] { --autumn: #96543d; --spring: #91ae91; }
+    /* A few terminal leaves persist after the rest of each spray has fallen. */
+    #rear-sprays g:nth-child(odd) use:last-child,
+    #front-sprays g:nth-child(even) use:last-child { --winter-opacity: .72; }
+    @media (prefers-reduced-motion: no-preference) {
+      /* 28-second year: snow settles by 45%; walk and draw until 76%;
+         snow-free by 80%; buds after 81% and new foliage after 83%. */
+      svg { --cycle: 28s; }
+      #rear-sprays, #front-sprays { clip-path: url(#artboard); }
+      #rear-sprays > g:nth-child(2n), #front-sprays > g:nth-child(3n) { --canopy-lag: .4s; }
+      #rear-sprays > g:nth-child(3n), #front-sprays > g:nth-child(3n+2) { --canopy-lag: .85s; }
+      #rear-sprays use, #front-sprays use { animation: year var(--cycle) ease-in-out var(--canopy-lag, 0s); }
+      /* The leaf keeps its autumn ink until the wind carries it past the artboard. */
+      .shed {
+        --landed-opacity: 1;
+        transform-box: fill-box; transform-origin: center;
+        animation: descent var(--cycle) ease-in-out var(--lag, 0s);
+      }
+      .shed use { --winter-ink: var(--autumn); }
+      #ground-wind { animation: gust var(--cycle) linear; }
+      #snow-caps { animation: snow-cover var(--cycle) ease-in-out; }
+      #snow-caps path { animation: thaw var(--cycle) ease-in-out var(--melt-lag, 0s); }
+      #snow-caps path:nth-child(even) { --melt-lag: .45s; }
+      #snow-caps path:last-child { --melt-lag: .9s; }
+      .flurry { animation: snowfall var(--cycle) linear var(--lag, 0s); }
+      #snow-drawing { animation: snowbank var(--cycle) ease-in-out; }
+      #writer { animation: walk-and-write var(--cycle) linear; }
+      #twig { animation: tracing-tip var(--cycle) linear; }
+      #writing-arm { animation: reach var(--cycle) linear; }
+      .boot-step { transform-box: fill-box; transform-origin: center top; animation: footsteps var(--cycle) linear; }
+      /* The per-letter masks and the twig share these projected pen strokes.
+         Delay and duration are fractions of the year; nothing is revealed on a pen lift. */
+      .letter-stroke { animation: inscribe calc(var(--cycle) * var(--span)) linear calc(var(--cycle) * var(--start)) both; }
+      @keyframes inscribe { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+      .letter-complete { animation: finish-letter 1ms step-end calc(var(--cycle) * var(--end)) forwards; }
+      @keyframes finish-letter { to { opacity: 1; } }
+      .pencil-x { animation: pencil-under-swoosh var(--cycle) linear; }
+      @keyframes pencil-under-swoosh { 0%, 73.8% { opacity: 1; } 74%, 100% { opacity: 0; } }
+      .ink-down { animation: downstroke var(--cycle) linear; }
+      .ink-up { animation: upstroke var(--cycle) linear; }
+      .ink-finished { animation: finish-mark var(--cycle) linear; }
+      @keyframes snowbank {
+        0%, 39%, 80%, 100% { opacity: 0; } 45%, 76% { opacity: 1; }
+      }
+      @keyframes walk-and-write {
+        0%, 41% { opacity: 0; transform: translate(-38px,282px); }
+        42% { opacity: 1; transform: translate(-38px,282px); }
+        54%, 56.9% { transform: translate(224px,282px); }
+        59% { transform: translate(236px,282px); }
+        64% { transform: translate(248px,282px); }
+        67.8%, 70.8% { transform: translate(258px,282px); }
+        73.8%, 74.2% { transform: translate(270px,282px); }
+        78% { opacity: 1; transform: translate(348px,282px); }
+        79%, 100% { opacity: 0; transform: translate(348px,282px); }
+      }
+      @keyframes footsteps {
+        42%, 57%, 62%, 67%, 70%, 72%, 76% { transform: rotate(0); }
+        43%, 45%, 47%, 49%, 51%, 53%, 55%, 58%, 60%, 68%, 73%, 75% { transform: rotate(var(--step, 24deg)); }
+        44%, 46%, 48%, 50%, 52%, 54%, 56%, 59%, 61%, 69%, 74% { transform: rotate(calc(-1 * var(--step, 24deg))); }
+      }
+      /* Pen-down samples follow arc length along the projected letter masks.
+         The intermediate lifted tips leave the snow unmarked between letters. */
+      @keyframes tracing-tip {
+        0%, 53% { d: path('M6 -7 L23 -1'); }
+        54% { d: path('M6 -7 L19.03 12.8'); }
+        54.73% { d: path('M6.11 -6.89 L27.61 12.17'); }
+        54.91% { d: path('M6.14 -6.86 L28.95 10.5'); }
+        54.95% { d: path('M6.15 -6.85 L28.59 10.2'); }
+        55% { d: path('M6.16 -6.84 L28.06 10.18'); }
+        55.09% { d: path('M6.17 -6.83 L26.99 10.25'); }
+        55.45% { d: path('M6.23 -6.77 L22.69 10.55'); }
+        55.54% { d: path('M6.24 -6.76 L21.63 10.75'); }
+        55.63% { d: path('M6.25 -6.75 L20.73 11.32'); }
+        55.81% { d: path('M6.28 -6.72 L19.1 12.73'); }
+        55.99% { d: path('M6.31 -6.69 L17.48 14.14'); }
+        56.04% { d: path('M6.32 -6.68 L17.13 14.55'); }
+        56.06% { d: path('M6.32 -6.68 L17.16 14.7'); }
+        56.08% { d: path('M6.33 -6.67 L17.42 14.75'); }
+        56.17% { d: path('M6.34 -6.66 L18.49 14.74'); }
+        56.9% { d: path('M6.45 -6.55 L27.09 14.15'); }
+        57.12% { d: path('M6.49 -6.51 L30.75 4.09'); }
+        57.35% { d: path('M6.52 -6.48 L34.42 6.89'); }
+        58.6% { d: path('M6.72 -6.28 L20.08 14.32'); }
+        58.8% { d: path('M6.75 -6.25 L23.78 6.27'); }
+        59% { d: path('M6.78 -6.22 L27.48 9.07'); }
+        59.9% { d: path('M6.92 -6.08 L20.74 13.97'); }
+        60.02% { d: path('M6.94 -6.06 L23.39 4.28'); }
+        60.15% { d: path('M6.96 -6.04 L26.05 7.08'); }
+        60.53% { d: path('M7.02 -5.98 L25.16 7.71'); }
+        60.77% { d: path('M7.06 -5.94 L27.22 4.91'); }
+        61% { d: path('M7.09 -5.91 L29.29 8.62'); }
+        61.2% { d: path('M7.13 -5.87 L29.47 9.63'); }
+        61.4% { d: path('M7.16 -5.84 L29.46 10.72'); }
+        61.8% { d: path('M7.22 -5.78 L28.97 13.09'); }
+        61.92% { d: path('M7.24 -5.76 L24.88 10.29'); }
+        62.05% { d: path('M7.26 -5.74 L20.78 13.43'); }
+        62.95% { d: path('M7.4 -5.6 L29.82 8.26'); }
+        63.12% { d: path('M7.43 -5.57 L31.66 5.15'); }
+        63.3% { d: path('M7.45 -5.55 L33.5 7.95'); }
+        64.2% { d: path('M7.59 -5.41 L27.54 12.79'); }
+        64.33% { d: path('M7.61 -5.39 L29.58 3.19'); }
+        64.45% { d: path('M7.63 -5.37 L31.62 5.99'); }
+        64.8% { d: path('M7.69 -5.31 L30.48 6.62'); }
+        65% { d: path('M7.72 -5.28 L30.44 3.82'); }
+        65.2% { d: path('M7.75 -5.25 L30.39 12.41'); }
+        65.6% { d: path('M7.81 -5.19 L31.22 9.8'); }
+        65.8% { d: path('M7.84 -5.16 L31.64 8.5'); }
+        65.9% { d: path('M7.86 -5.14 L31.84 7.85'); }
+        65.95% { d: path('M7.87 -5.13 L31.9 7.67'); }
+        66% { d: path('M7.88 -5.12 L31.8 8.07'); }
+        66.05% { d: path('M7.88 -5.12 L31.7 8.48'); }
+        66.1% { d: path('M7.89 -5.11 L31.85 8.44'); }
+        66.2% { d: path('M7.91 -5.09 L32.31 8.08'); }
+        66.4% { d: path('M7.94 -5.06 L33.35 7.74'); }
+        66.8% { d: path('M8 -5 L35.5 7.51'); }
+        67.3% { d: path('M4 -12 L19 4'); }
+        67.8% { d: path('M1 -18 L5.9 2.6'); }
+        68.3% { d: path('M2 -13.75 L10.4 6'); }
+        68.8% { d: path('M3 -9.5 L13.2 10.9'); }
+        69.3% { d: path('M4 -5.25 L13.6 16.5'); }
+        69.8% { d: path('M5 -1 L9.6 18.6'); }
+        70.8% { d: path('M2 3 L2.5 24.4'); }
+        71.05% { d: path('M2.17 1.5 L-3.6 23.1'); }
+        71.3% { d: path('M2.33 0 L-3.6 18.6'); }
+        71.55% { d: path('M2.5 -1.5 L-.4 15.4'); }
+        72.3% { d: path('M3 -6 L10.8 8.3'); }
+        73.05% { d: path('M6.5 -10.5 L22.8 3.1'); }
+        73.66% { d: path('M9.35 -14.16 L32.6 -.7'); }
+        73.8% { d: path('M10 -15 L32.1 -.7'); }
+        74.8%, 100% { d: path('M6 -7 L23 -1'); }
+      }
+      @keyframes reach {
+        0%, 54%, 74.8%, 100% { d: path('M-4 -15 Q-3 -6 6 -7'); }
+        66.8% { d: path('M-4 -15 Q-1 -6 8 -5'); }
+        67.3% { d: path('M-4 -15 Q-3 -10 4 -12'); }
+        67.8% { d: path('M-4 -15 Q-2 -13 1 -18'); }
+        69.8% { d: path('M-4 -15 Q-2 -4 5 -1'); }
+        70.8% { d: path('M-4 -15 Q-4 -3 2 3'); }
+        72.3% { d: path('M-4 -15 Q-4 -7 3 -6'); }
+        73.8% { d: path('M-4 -15 Q1 -9 10 -15'); }
+      }
+      @keyframes downstroke { 0%, 67.8% { stroke-dashoffset: 105; } 69.8%, 100% { stroke-dashoffset: 0; } }
+      @keyframes upstroke { 0%, 70.8% { stroke-dashoffset: 105; } 73.8%, 100% { stroke-dashoffset: 0; } }
+      @keyframes finish-mark { 0%, 73.6% { opacity: 0; } 73.8%, 100% { opacity: 1; } }
+      @keyframes descent {
+        0%, 16% { transform: none; opacity: 1; }
+        19% { transform: translate(var(--sway), calc(var(--drop) * .28)) rotate(-32deg); }
+        22% { transform: translate(calc(var(--dx) - var(--sway)), calc(var(--drop) * .58)) rotate(28deg); }
+        26%, 29% { transform: translate(var(--dx), var(--drop)) scaleY(.56) rotate(var(--rest)); opacity: 1; }
+        31% { transform: translate(calc(var(--dx) + 8px), calc(var(--drop) - 3px)) rotate(calc(var(--rest) + 26deg)); animation-timing-function: ease-in; }
+        34% { transform: translate(calc(var(--dx) + 65px), calc(var(--drop) - 32px + var(--sway))) rotate(calc(var(--rest) + 130deg)); animation-timing-function: linear; }
+        37%, 39% { transform: translate(calc(var(--dx) + 335px), calc(var(--drop) - 56px + var(--sway))) rotate(calc(var(--rest) + 320deg)); opacity: 1; }
+        /* Reset on the twig only while invisible; no visible leaf dissolves on the ground. */
+        39.1% { transform: translate(calc(var(--dx) + 335px), var(--drop)); opacity: 0; }
+        40%, 83% { transform: none; opacity: 0; }
+        94%, 100% { transform: none; opacity: 1; }
+      }
+      @keyframes gust {
+        0%, 29% { opacity: 0; stroke-dashoffset: 25; }
+        31%, 34% { opacity: .58; }
+        37%, 100% { opacity: 0; stroke-dashoffset: -100; }
+      }
+      @keyframes snowfall {
+        0%, 39% { opacity: 0; transform: translate(-12px, -65px); }
+        41% { opacity: .95; }
+        43% { transform: translate(4px, -26px); }
+        45% { opacity: .85; }
+        46%, 100% { opacity: 0; transform: none; }
+      }
+      @keyframes snow-cover {
+        0%, 40%, 80%, 100% { opacity: 0; }
+        45%, 74% { opacity: 1; }
+      }
+      @keyframes thaw {
+        0%, 71% { clip-path: inset(0) fill-box; }
+        75% { clip-path: inset(0 12% 17% 9% round 3px) fill-box; }
+        79%, 100% { clip-path: inset(17% 49% 70% 49% round 3px) fill-box; }
+      }
+      #spring-tips > g:nth-child(even) { --bud-lag: .65s; }
+      #spring-tips > g:nth-child(3) { --bud-lag: .35s; }
+      #spring-tips > g:last-child { --bud-lag: 1s; }
+      .bud { animation: budding var(--cycle) ease-in-out var(--bud-lag, 0s); }
+      .bloom { animation: flowering var(--cycle) ease-in-out var(--bud-lag, 0s); }
+      #visitor {
+        offset-path: path('M10 213 C23 218 30 191 48 194 S69 183 79 177 C93 168 110 186 108 201 S81 218 58 213 S28 212 13 230');
+        offset-anchor: 0px 0px;
+        animation: visit var(--cycle) ease-in-out;
+      }
+      @keyframes budding {
+        0%, 81% { opacity: 0; transform: scale(.18); }
+        85%, 86% { opacity: 1; transform: scale(1); }
+        89%, 100% { opacity: 0; transform: scale(.8); }
+      }
+      @keyframes flowering {
+        0%, 85% { opacity: 0; transform: scale(.15); }
+        89%, 93% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(.88); }
+      }
+      @keyframes visit {
+        0%, 86% { opacity: 0; offset-distance: 0%; }
+        89% { opacity: 1; }
+        /* Hold the head at the nectar cup before banking away. */
+        91%, 93% { opacity: 1; offset-distance: 34.7%; }
+        96% { opacity: 1; }
+        98%, 100% { opacity: 0; offset-distance: 100%; }
+      }
+      @keyframes year {
+        /* Unspecified endpoints use the underlying green ink and opaque leaf. */
+        0%, 100% { opacity: 1; }
+        12%, 16% { fill: var(--autumn); opacity: 1; }
+        33%, 83% { fill: var(--winter-ink, #948272); opacity: var(--landed-opacity, var(--winter-opacity, 0)); }
+        89% { fill: var(--spring); opacity: .34; }
+        94% { fill: var(--spring); opacity: 1; }
+        97%, 100% { opacity: 1; }
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="artboard"><rect width="320" height="320"/></clipPath>
+    <!-- Reveal the official orange shape, without replacing it with an approximation. -->
+    <mask id="twig-trace" maskUnits="userSpaceOnUse" x="-24" y="-12" width="100" height="48">
+      <g fill="none" stroke="white" stroke-width="7.5" stroke-linecap="butt" stroke-dasharray="105 105" stroke-dashoffset="105">
+        <path class="ink-down" pathLength="100" d="M15.936 -0.405C18.558 1.085 20.585 2.863 21.923 5.029C23.261 7.194 23.911 9.743 23.688 12.843C23.788 13.843 22.456 14.784 19.602 15.642"/>
+        <path class="ink-up" pathLength="100" d="M12.495 21.359C4.498 20.809 5.581 17.549 10.327 13.975C12.7 12.188 15.965 10.313 19.552 8.552C23.138 6.791 27.048 5.142 30.878 3.741C34.676 2.433 38.51 1.16 42.378 -0.082C46.247 -1.324 50.148 -2.535 54.08 -3.718"/>
+      </g>
+      <rect class="ink-finished" x="-24" y="-12" width="100" height="48" fill="white" opacity="0"/>
+    </mask>
+    <!-- The ELIXIR master uses the orange helix as its X. Trace that crossing
+         and the second i dot in pencil first, then retrace them in orange. -->
+    <path id="orange-master" d="M50.115 -3.445C49.054 -3.373 48.033 -3.065 47.415 -2.627C46.798 -2.188 46.678 -1.682 47.122 -1.295C46.805 -1.205 46.063 -0.998 45.012 -0.695C44.625 -1.091 43.612 -1.241 42.552 -1.063C41.492 -0.886 40.652 -0.426 40.525 0.059C40.482 0.244 40.55 0.419 40.726 0.565L38.981 1.09C38.557 0.744 37.504 0.698 36.585 0.982C35.665 1.266 35.201 1.785 35.551 2.159C34.919 2.36 34.28 2.566 33.632 2.777C33.421 2.694 33.128 2.66 32.805 2.68C32.056 2.731 31.352 3.054 31.23 3.407C31.213 3.461 31.211 3.514 31.223 3.564C28.702 4.403 26.196 5.321 23.704 6.326C22.461 4.091 20.374 1.881 17.095 0.308C17.095 0.308 17.095 0.308 17.095 0.308C16.715 0.119 16.25 0.246 16.693 0.477L16.707 0.486C19.392 1.994 21.079 4.471 22.013 7.023C17.345 8.941 11.786 11.783 8.278 14.539C4.77 17.294 3.41 19.96 8.219 20.895C9.617 21.17 10.699 20.391 10.127 20.214C10.021 20.184 6.148 18.909 11.081 14.702L18.423 14.197C18.685 14.189 18.97 14.103 19.16 13.974C19.35 13.846 19.413 13.697 19.325 13.588C19.237 13.48 19.012 13.429 18.743 13.458L12.058 13.917C12.729 13.409 13.433 12.917 14.167 12.442L19.338 12.087C19.724 12.06 20.105 11.878 20.189 11.682C20.273 11.486 20.029 11.35 19.646 11.376L15.394 11.668C16.117 11.229 16.886 10.771 17.761 10.293L20.188 10.127C20.566 10.101 20.939 9.925 21.019 9.737C21.1 9.548 20.86 9.417 20.484 9.443L19.152 9.535C20.119 9.02 21.165 8.488 22.285 7.94L22.315 7.926C23.044 10.385 23.034 12.763 22.494 13.606C22.328 13.905 21.884 14.193 21.318 14.366C20.901 14.482 20.663 14.753 21.197 14.803C22.901 14.96 24.385 13.934 24.862 13.18C25.339 12.425 25.325 9.784 24.064 7.084C26.585 5.935 29.139 4.887 31.724 3.933C31.912 3.977 32.14 3.991 32.382 3.973C33.142 3.921 33.849 3.589 33.96 3.237C33.974 3.194 33.978 3.153 33.972 3.113C34.648 2.872 35.312 2.638 35.962 2.413C36.46 2.582 37.218 2.569 37.902 2.382C38.587 2.194 39.074 1.865 39.159 1.54C39.176 1.471 39.176 1.404 39.159 1.339C39.793 1.132 40.402 0.935 40.986 0.748C41.645 1.048 42.814 1.043 43.797 0.735C44.781 0.427 45.318 -0.1 45.116 -0.536C46.155 -0.849 46.894 -1.069 47.26 -1.182C47.997 -0.706 49.547 -0.608 50.933 -0.957C52.32 -1.306 53.143 -1.995 52.928 -2.594C52.713 -3.192 51.54 -3.54 50.115 -3.445Z"/>
+    <clipPath id="x-footprint"><use href="#orange-master"/></clipPath>
+    <mask id="letter-e" maskUnits="userSpaceOnUse" x="-24" y="-12" width="100" height="48">
+      <path id="trace-e" class="letter-stroke" pathLength="100" style="--start: 0.5400; --span: 0.0290" d="M-4.97 9.8 L3.58 9.21 L4.57 8.13 L4.99 7.44 L4.5 7.15 L-1.43 7.56 L-2.59 7.8 L-3.3 8.34 L-6.7 11.3 L-6.96 11.67 L-6.37 11.8 L3.09 11.15" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="100 140" stroke-dashoffset="100"/>
+      <rect x="-24" y="-12" width="100" height="48" fill="white" class="letter-complete" style="--end: 0.5690" opacity="0"/>
+    </mask>
+    <mask id="letter-l" maskUnits="userSpaceOnUse" x="-24" y="-12" width="100" height="48">
+      <path id="trace-l" class="letter-stroke" pathLength="100" style="--start: 0.5735; --span: 0.0125" d="M12.99 3.89 L5.79 11.32" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="100 140" stroke-dashoffset="100"/>
+      <rect x="-24" y="-12" width="100" height="48" fill="white" class="letter-complete" style="--end: 0.5860" opacity="0"/>
+    </mask>
+    <mask id="letter-i1" maskUnits="userSpaceOnUse" x="-24" y="-12" width="100" height="48">
+      <path id="trace-i1" class="letter-stroke" pathLength="100" style="--start: 0.5900; --span: 0.0090" d="M15.48 6.07 L10.9 10.97" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="100 140" stroke-dashoffset="100"/>
+      <rect x="-24" y="-12" width="100" height="48" fill="white" class="letter-complete" style="--end: 0.5990" opacity="0"/>
+    </mask>
+    <mask id="letter-dot1" maskUnits="userSpaceOnUse" x="-24" y="-12" width="100" height="48">
+      <path id="trace-dot1" class="letter-stroke" pathLength="100" style="--start: 0.6015; --span: 0.0038" d="M16.81 4.08 L16.83 4.71" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="100 140" stroke-dashoffset="100"/>
+      <rect x="-24" y="-12" width="100" height="48" fill="white" class="letter-complete" style="--end: 0.6053" opacity="0"/>
+    </mask>
+    <mask id="letter-i2" maskUnits="userSpaceOnUse" x="-24" y="-12" width="100" height="48">
+      <path id="trace-i2" class="letter-stroke" pathLength="100" style="--start: 0.6330; --span: 0.0090" d="M31.82 4.95 L28.07 9.79" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="100 140" stroke-dashoffset="100"/>
+      <rect x="-24" y="-12" width="100" height="48" fill="white" class="letter-complete" style="--end: 0.6420" opacity="0"/>
+    </mask>
+    <mask id="letter-r" maskUnits="userSpaceOnUse" x="-24" y="-12" width="100" height="48">
+      <path id="trace-r" class="letter-stroke" pathLength="100" style="--start: 0.6520; --span: 0.0160" d="M33.55 9.41 L37.03 4.59 L37.1 5.57 L38.29 4.99 L39.73 4.73 L42.87 4.51" fill="none" stroke="white" stroke-width="4.8" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="100 140" stroke-dashoffset="100"/>
+      <rect x="-24" y="-12" width="100" height="48" fill="white" class="letter-complete" style="--end: 0.6680" opacity="0"/>
+    </mask>
+    <path id="blade" d="M0 0C5-8 15-8 24-4C19 3 10 9 0 0Z"/>
+    <path id="oval" d="M0 0C5-7 15-10 24-5C21 2 10 8 0 0Z"/>
+    <g id="closed-bud">
+      <path d="M0 1C-6-1-6-7-2-11C3-10 6-3 0 1Z" fill="#c47880"/>
+      <path d="M0 2C-3 1-5-2-5-5L0-2L3-6C4-2 2 1 0 2Z" fill="#638065"/>
+    </g>
+    <path id="petal" d="M0 1C-2-1-6-4-5-8C-4-11-1-12 1-10C4-12 7-9 6-6C5-3 2-1 0 1Z" fill="#f3cfcc" stroke="#ac747a" stroke-width=".85"/>
+    <g id="corolla">
+      <use href="#petal"/><use href="#petal" transform="rotate(73)"/>
+      <use href="#petal" transform="rotate(145)"/><use href="#petal" transform="rotate(215)"/>
+      <use href="#petal" transform="rotate(287)"/>
+      <circle r="3" fill="#bb803c"/><circle cx="-.7" cy="-.6" r="1.3" fill="#f9d77c"/>
+    </g>
+  </defs>
+  <g id="ground-wind" opacity="0" fill="none" stroke="#87998b" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="25 110">
+    <path pathLength="100" d="M8 289C51 297 77 263 108 274S156 287 183 270"/>
+    <path pathLength="100" d="M43 301C84 296 91 278 123 282S170 284 196 278"/>
+  </g>
+  <g id="rear-sprays">
+    <!-- Lower sprays spread beyond the left scaffold. -->
+    <g>
+      <path d="M113 144C91 145 69 164 43 161" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#547560" transform="translate(105.1 145.1) rotate(238.9) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(95.1 148.0) rotate(109.7) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#668673" transform="translate(82.9 152.6) rotate(216.3) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(71.8 156.8) rotate(110.0) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(55.2 160.9) rotate(221.1) scale(0.83 1.20)"/>
+      <g class="shed" style="--sway: -14px; --dx: 19px; --drop: 137px; --rest: 8deg"><use href="#blade" fill="#7e916d" transform="translate(43.0 161.0) rotate(-177.4) scale(0.96 1.30)"/></g>
+    </g>
+    <!-- Lower right shoulder. -->
+    <g>
+      <path d="M228 122C246 133 268 143 286 136" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#668673" transform="translate(236.9 127.1) rotate(88.3) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#8caa95" transform="translate(248.6 132.7) rotate(-42.5) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(260.0 136.6) rotate(71.2) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#a1ae89" transform="translate(273.6 138.3) rotate(-48.9) scale(0.96 1.20)"/>
+      <g class="shed" style="--sway: -12px; --dx: -24px; --drop: 166px; --rest: 30deg; --lag: .26s"><use href="#oval" fill="#668673" transform="translate(286.0 136.0) rotate(-17.3) scale(0.83 1.20)"/></g>
+    </g>
+    <!-- Inner fork, left. -->
+    <g>
+      <path d="M121 102C104 102 77 104 57 96" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#406653" transform="translate(111.5 102.1) rotate(109.0) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#547560" transform="translate(102.2 102.2) rotate(233.9) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#668673" transform="translate(87.4 101.9) rotate(-233.6) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(71.7 100.1) rotate(-121.8) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#7e916d" transform="translate(57.0 96.0) rotate(-164.2) scale(0.96 1.30)"/>
+    </g>
+    <!-- Tall central leader. -->
+    <g>
+      <path d="M150 92C144 68 141 43 145 28" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#547560" transform="translate(148.0 83.3) rotate(-31.2) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(145.9 72.6) rotate(-150.8) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#668673" transform="translate(144.1 60.0) rotate(-38.3) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(143.3 49.5) rotate(-143.3) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(143.6 35.9) rotate(-36.1) scale(0.83 1.20)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(145.0 28.0) rotate(-78.1) scale(0.79 1.11)"/>
+    </g>
+    <!-- Back of the high right crown. -->
+    <g>
+      <path d="M201 90C198 71 201 49 211 32" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#668673" transform="translate(200.0 80.7) rotate(-33.1) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#8caa95" transform="translate(200.1 68.7) rotate(-150.9) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(201.7 57.3) rotate(-21.9) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#a1ae89" transform="translate(205.4 43.9) rotate(-117.7) scale(0.96 1.20)"/>
+      <g class="shed" style="--sway: 24px; --dx: -5px; --drop: 270px; --rest: 60deg; --lag: .12s"><use href="#oval" fill="#7e916d" transform="translate(211.0 32.0) rotate(-65.5) scale(0.88 1.20)"/></g>
+    </g>
+    <!-- Outer right leader. -->
+    <g>
+      <path d="M255 92C259 68 259 50 249 41" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#668673" transform="translate(256.7 79.6) rotate(-142.8) scale(1.04 1.30)"/>
+      <use href="#oval" fill="#7e916d" transform="translate(257.4 70.9) rotate(-28.6) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#547560" transform="translate(257.3 61.4) rotate(-146.5) scale(1.04 1.30)"/>
+      <use href="#blade" fill="#8caa95" transform="translate(255.7 52.3) rotate(-58.3) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#7e916d" transform="translate(253.3 46.4) rotate(-165.5) scale(0.88 1.11)"/>
+      <g class="shed" style="--sway: 9px; --dx: 5px; --drop: 257px; --rest: -32deg; --lag: .35s"><use href="#blade" fill="#a1ae89" transform="translate(249.0 41.0) rotate(-135.0) scale(0.75 1.20)"/></g>
+    </g>
+    <!-- Center, above the lower fork. -->
+    <g>
+      <path d="M161 150C176 137 184 124 192 113" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#547560" transform="translate(166.1 145.3) rotate(27.0) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(171.8 139.5) rotate(-98.6) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#668673" transform="translate(177.6 132.6) rotate(6.8) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(182.2 126.7) rotate(-104.5) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(188.1 118.4) rotate(-6.8) scale(0.83 1.20)"/>
+      <use href="#blade" fill="#8caa95" transform="translate(192.0 113.0) rotate(-50.0) scale(0.79 1.11)"/>
+    </g>
+  </g>
+  <!-- Snow and drawing thaw together; the shallow drift sits behind the roots. -->
+  <g clip-path="url(#artboard)">
+    <g id="snow-drawing" opacity="0">
+      <path fill="#e8f0f2" d="M63 294Q74 288 95 290T136 286Q157 284 177 277Q203 269 219 271Q240 264 260 270Q290 268 307 282Q325 294 310 301Q299 306 284 305Q263 317 228 313Q202 311 180 305Q153 299 130 302Q91 305 63 294Z"/>
+      <path fill="#f8fbfa" d="M185 289Q198 275 214 275Q224 265 244 268Q282 263 296 275Q311 279 311 289Q278 283 271 291Q251 293 242 300Q221 307 211 299Q204 294 185 297Z"/>
+      <path d="M117 297Q131 294 141 296M273 303q12-1 18-5" fill="none" stroke="#b9cbd1" stroke-width="1.2" stroke-linecap="round"/>
+      <!-- ELIXIR artwork: https://elixir-europe.org/sites/default/files/icon/2024-10/elixir-logo.svg -->
+      <!-- Logo and reveal guides share the ground projection of source (x,y):
+           (0.32x - 0.103y, -0.022x + 0.144y) / (1 - 0.00165y).
+           Baked into SVG curves so masked strokes also recede without CSS 3D. -->
+      <g id="elixir-in-snow" transform="translate(248 285)">
+        <g class="pencil-x" clip-path="url(#x-footprint)" fill="none" stroke="#544f4c" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="100 140" stroke-dashoffset="100">
+          <path id="trace-x-down" class="letter-stroke" pathLength="100" style="--start: 0.6100; --span: 0.0080" d="M22.09 5.62 L23.12 7.19 L23.69 10.09"/>
+          <path id="trace-x-up" class="letter-stroke" pathLength="100" style="--start: 0.6205; --span: 0.0090" d="M16.1 10.43 L22.34 7.41 L27.3 5.26"/>
+          <path id="trace-dot2" class="letter-stroke" pathLength="100" style="--start: 0.6445; --span: 0.0035" d="M32.8 2.99 L32.59 3.62"/>
+        </g>
+        <use href="#orange-master" mask="url(#twig-trace)" fill="#ee7601"/>
+        <g class="ink-letters" fill="#544f4c">
+          <path mask="url(#letter-i1)" d="M9.313 11.116C9.517 10.967 9.704 10.808 9.933 10.617C10.194 10.401 10.428 10.182 10.631 9.963L13.333 7.157C13.576 6.88 13.758 6.677 13.844 6.557C13.936 6.45 14.007 6.342 14.057 6.237L14.117 6.12L16.896 5.929L13.333 9.778C13.068 10.061 12.876 10.281 12.756 10.434C12.625 10.589 12.524 10.746 12.455 10.9L9.313 11.116Z"/>
+          <path mask="url(#letter-e)" d="M1.955 11.622L-6.791 12.223C-7.668 12.284 -8.184 12.226 -8.371 12.042C-8.45 11.908 -8.416 11.743 -8.275 11.57C-8.136 11.382 -7.954 11.194 -7.734 11.008L-5.023 8.618C-4.496 8.149 -3.923 7.806 -3.352 7.585C-2.646 7.343 -1.889 7.199 -1.208 7.174L4.933 6.751C5.805 6.691 6.321 6.741 6.507 6.907C6.622 7.026 6.621 7.182 6.5 7.348C6.393 7.519 6.241 7.694 6.045 7.867L4.482 9.416L-4.137 10.008L-5.296 11.058C-5.388 11.142 -5.466 11.225 -5.531 11.309C-5.569 11.364 -5.598 11.407 -5.57 11.426C-5.553 11.486 -5.383 11.506 -5.085 11.486L1.288 11.048C1.843 11.011 2.416 10.944 2.995 10.847L1.955 11.622ZM3.646 7.823C3.748 7.741 3.827 7.658 3.879 7.575C3.899 7.541 3.905 7.509 3.899 7.479C3.789 7.419 3.599 7.4 3.381 7.428L-0.956 7.726C-1.17 7.731 -1.411 7.779 -1.629 7.859C-1.871 7.964 -2.057 8.094 -2.149 8.223L-3.416 9.361L2.448 8.958L3.646 7.823Z"/>
+          <path mask="url(#letter-l)" d="M4.133 11.472C4.361 11.305 4.574 11.127 4.832 10.913C5.127 10.67 5.392 10.425 5.626 10.18L10.588 5.136C10.877 4.838 11.08 4.621 11.192 4.491C11.304 4.361 11.389 4.215 11.495 4.025L14.396 3.826L8.494 9.983C8.19 10.3 7.966 10.544 7.824 10.718C7.675 10.893 7.556 11.069 7.468 11.243L4.133 11.472Z"/>
+          <path mask="url(#letter-i2)" d="M26.374 9.943C26.554 9.795 26.715 9.639 26.912 9.45C27.138 9.236 27.334 9.02 27.501 8.804L29.742 6.029C29.937 5.755 30.086 5.554 30.147 5.436C30.221 5.33 30.271 5.224 30.298 5.121L30.338 5.005L33.141 4.812L30.218 8.617C30 8.897 29.841 9.114 29.751 9.265C29.647 9.419 29.573 9.573 29.531 9.726L26.374 9.943Z"/>
+          <path mask="url(#letter-r)" d="M41.128 5.015C40.816 5.036 40.515 5.039 40.169 5.062L38.793 5.157C38.578 5.165 38.356 5.207 38.16 5.276C37.954 5.368 37.801 5.483 37.728 5.604L35.867 8.228C35.602 8.552 35.41 8.884 35.299 9.216L35.267 9.332L32.147 9.547C32.324 9.379 32.498 9.22 32.631 9.067C32.763 8.915 32.931 8.706 33.165 8.414L35.216 5.653C35.432 5.387 35.551 5.187 35.657 5.036C35.731 4.899 35.784 4.762 35.816 4.628L38.313 4.457L38.09 4.927C38.265 4.775 38.515 4.64 38.811 4.535C39.164 4.427 39.548 4.362 39.921 4.346L42.353 4.179L42.834 4.632C42.694 4.697 42.563 4.766 42.445 4.84C42.283 4.938 42.173 4.984 42.11 4.988C41.755 5.001 41.43 5.004 41.128 5.015Z"/>
+          <path mask="url(#letter-dot1)" d="M18.142 4.318C17.969 4.674 17.212 5.01 16.452 5.062C15.692 5.114 15.227 4.863 15.41 4.506C15.593 4.149 16.346 3.822 17.095 3.77C17.844 3.719 18.314 3.961 18.142 4.318Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <!-- Tapered trunk, spreading roots and main branches. -->
+  <g fill="#172642">
+    <path d="M105 286c25-9 36-22 42-48 6-24 3-48-2-74-5-28-1-60 15-91 5-10 12-19 22-29-16 22-27 51-28 78-1 26 8 49 9 76 2 31-3 57 15 73 10 9 25 14 42 17-19 0-33-3-45-9-10-6-18-11-24-11-7 0-15 4-24 8-8 4-15 7-22 10z"/>
+    <path d="M148 179c-15-25-38-36-59-44-28-11-42-24-53-46 12 17 30 29 57 38 25 9 45 20 56 35zm2-34c-8-23-18-36-36-51-16-13-26-28-31-45 8 16 20 29 36 40 16 11 26 22 33 41zm4 21c15-20 43-29 63-39 26-14 43-33 51-57-4 25-22 48-47 63-26 16-51 23-66 45zm0-34c12-23 27-33 46-43 17-9 28-20 37-38-5 19-16 32-34 43-19 12-37 22-48 48z"/>
+    <path d="M145 248c-22 15-38 9-62 18-14 5-23 13-29 22 10-7 19-12 31-15 18-5 38-2 52-9-19 15-41 16-56 32 21-10 42-11 59-26zm17 6c13 5 22 2 39 4 20 2 33 10 43 25-14-11-29-17-45-18-12-1-17 1-23 0 16 13 39 16 48 30-17-10-36-13-50-23z"/>
+  </g>
+  <!-- Finer branches, including the short stem that carries the community ornament. -->
+  <g fill="none" stroke="#172642" stroke-linecap="round">
+    <path stroke-width="3" d="M91 130c-13-14-15-30-13-43m-10 31c-16 0-28 2-40 11m86-37c-12-2-21-6-28-14m39 24c2-16-2-34-11-46m42 61c-5-18-9-32-5-49m51 25c17-2 28-1 43-7M214 133c-3 8-1 16 0 24M236 116c16-1 29-5 40-14m-14-20c-1-10-2-17-5-23"/>
+    <path stroke-width="2.4" d="M75 270c-9 1-16-1-23-4m49 18c-11 0-20 2-26 5m143-20c14 0 23 3 30 10m-44 6c8-1 15 0 22 4m-76-21c-4 12-10 19-20 26m24-20c4 11 12 18 23 23"/>
+  </g>
+  <g id="front-sprays">
+    <!-- Inside the eastern fork. -->
+    <g>
+      <path d="M207 135C210 125 213 115 220 108" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#547560" transform="translate(209.0 128.4) rotate(-119.0) scale(0.79 1.20)"/>
+      <use href="#oval" fill="#8caa95" transform="translate(212.4 119.5) rotate(-11.8) scale(0.92 1.30)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(220.0 108.0) rotate(-37.0) scale(0.79 1.11)"/>
+    </g>
+    <!-- Low bough to the left. -->
+    <g>
+      <path d="M115 142C99 157 88 169 79 177" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#406653" transform="translate(107.3 149.4) rotate(65.9) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#547560" transform="translate(101.1 155.4) rotate(189.3) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#668673" transform="translate(93.0 163.5) rotate(78.0) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(85.6 170.9) rotate(183.8) scale(1.00 1.11)"/>
+      <g class="shed" style="--sway: 13px; --dx: 5px; --drop: 113px; --rest: 30deg; --lag: .32s"><use href="#oval" fill="#547560" transform="translate(79.0 177.0) rotate(144.4) scale(0.79 1.11)"/></g>
+    </g>
+    <!-- Western tip. -->
+    <g>
+      <path d="M65 121C52 115 34 105 25 92" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#668673" transform="translate(58.4 117.8) rotate(-93.0) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#8caa95" transform="translate(49.7 113.0) rotate(-214.4) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(41.3 107.6) rotate(-87.7) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#a1ae89" transform="translate(32.1 100.1) rotate(-184.6) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#668673" transform="translate(25.0 92.0) rotate(-130.7) scale(0.79 1.20)"/>
+    </g>
+    <!-- Ascending left bough. -->
+    <g>
+      <path d="M80 126C77 109 76 91 69 78" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#668673" transform="translate(78.5 116.8) rotate(-157.4) scale(1.04 1.30)"/>
+      <use href="#oval" fill="#7e916d" transform="translate(77.5 109.6) rotate(-39.5) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#547560" transform="translate(76.1 101.0) rotate(-152.1) scale(1.04 1.30)"/>
+      <use href="#blade" fill="#8caa95" transform="translate(74.1 91.8) rotate(-56.3) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#7e916d" transform="translate(72.1 85.0) rotate(-155.7) scale(0.88 1.11)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(69.0 78.0) rotate(-115.3) scale(0.92 1.20)"/>
+    </g>
+    <!-- Left shoulder. -->
+    <g>
+      <path d="M83 107C74 76 54 71 48 61" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#406653" transform="translate(77.6 93.3) rotate(-187.5) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#547560" transform="translate(71.8 84.2) rotate(-73.6) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#668673" transform="translate(62.7 74.6) rotate(-195.7) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(54.1 67.5) rotate(-92.0) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#547560" transform="translate(48.0 61.0) rotate(-123.0) scale(0.83 1.20)"/>
+    </g>
+    <!-- Higher left growth. -->
+    <g>
+      <path d="M119 88C121 63 112 48 107 33" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#668673" transform="translate(119.2 76.7) rotate(-32.9) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#8caa95" transform="translate(117.6 64.4) rotate(-166.8) scale(1.25 1.39)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(114.8 54.2) rotate(-51.1) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#a1ae89" transform="translate(110.7 43.0) rotate(-159.3) scale(0.96 1.20)"/>
+      <g class="shed" style="--sway: -18px; --dx: 9px; --drop: 275px; --rest: -65deg; --lag: .2s"><use href="#oval" fill="#547560" transform="translate(107.0 33.0) rotate(-104.4) scale(0.92 1.11)"/></g>
+    </g>
+    <!-- Young growth below the top ornament. -->
+    <g>
+      <path d="M157 111C159 89 171 70 180 58" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#406653" transform="translate(158.8 100.1) rotate(-146.5) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#547560" transform="translate(161.6 90.9) rotate(-16.2) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#668673" transform="translate(166.9 78.6) rotate(-119.9) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(173.5 67.3) rotate(-9.1) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#668673" transform="translate(180.0 58.0) rotate(-48.1) scale(0.71 1.11)"/>
+    </g>
+    <!-- Upper fork. -->
+    <g>
+      <path d="M183 105C183 92 184 80 179 65" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#7e916d" transform="translate(183.1 95.8) rotate(-153.7) scale(0.83 1.20)"/>
+      <use href="#oval" fill="#547560" transform="translate(182.8 84.6) rotate(-48.0) scale(0.88 1.20)"/>
+      <use href="#blade" fill="#668673" transform="translate(181.8 76.2) rotate(-154.7) scale(0.67 1.02)"/>
+      <use href="#blade" fill="#406653" transform="translate(179.0 65.0) rotate(-97.4) scale(0.67 1.02)"/>
+    </g>
+    <!-- Right crown. -->
+    <g>
+      <path d="M201 94C222 84 236 66 237 48" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#406653" transform="translate(211.1 88.2) rotate(-104.1) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#547560" transform="translate(218.8 82.2) rotate(12.0) scale(1.17 1.30)"/>
+      <use href="#blade" fill="#668673" transform="translate(228.0 72.1) rotate(-111.4) scale(0.96 1.20)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(234.3 60.3) rotate(-21.2) scale(1.00 1.11)"/>
+      <use href="#oval" fill="#668673" transform="translate(237.0 48.0) rotate(-83.8) scale(0.88 1.20)"/>
+    </g>
+    <!-- Eastern tip. -->
+    <g>
+      <path d="M245 114C267 110 282 99 291 85" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#547560" transform="translate(252.6 112.3) rotate(55.5) scale(1.21 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(261.3 109.3) rotate(-73.3) scale(1.08 1.48)"/>
+      <use href="#blade" fill="#668673" transform="translate(270.5 104.7) rotate(27.2) scale(1.12 1.30)"/>
+      <use href="#blade" fill="#7e916d" transform="translate(277.7 99.8) rotate(-89.6) scale(1.04 1.39)"/>
+      <use href="#oval" fill="#a1ae89" transform="translate(286.2 91.5) rotate(-1.8) scale(0.83 1.20)"/>
+      <use href="#blade" fill="#547560" transform="translate(291.0 85.0) rotate(-62.3) scale(0.75 1.02)"/>
+    </g>
+    <!-- A hanging spray below the eastern bough. -->
+    <g>
+      <path d="M224 129C237 141 242 156 250 164" fill="none" stroke="#405949" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#blade" fill="#668673" transform="translate(230.3 135.7) rotate(-8.4) scale(1.04 1.30)"/>
+      <use href="#oval" fill="#7e916d" transform="translate(234.4 141.1) rotate(114.1) scale(1.12 1.39)"/>
+      <use href="#blade" fill="#547560" transform="translate(238.6 147.6) rotate(6.1) scale(1.04 1.30)"/>
+      <use href="#blade" fill="#8caa95" transform="translate(242.9 154.5) rotate(105.8) scale(0.96 1.20)"/>
+      <use href="#oval" fill="#7e916d" transform="translate(246.1 159.4) rotate(8.1) scale(0.88 1.11)"/>
+      <g class="shed" style="--sway: 15px; --dx: -31px; --drop: 133px; --rest: -38deg"><use href="#blade" fill="#668673" transform="translate(250.0 164.0) rotate(50.0) scale(0.75 1.11)"/></g>
+    </g>
+  </g>
+  <!-- The child steps in front of the exposed roots. -->
+  <g clip-path="url(#artboard)">
+    <g id="writer" opacity="0" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Two boots, a flared wool coat and a rust-colored knitted cap. -->
+      <path class="boot-step" style="--step: -24deg" d="M-3 -4l2 11 5 1-.2 2-8-.4-3-13Z" fill="#454850"/>
+      <path class="boot-step" d="M-9 -4l-1 11 4 2-.7 1.7-7-1 1-14Z" fill="#343944"/>
+      <path d="M-8 -22Q-13-22-13-16l-1 13q5 3 13 1L-3-16q-1-6-5-6Z" fill="#52736e"/>
+      <path d="M-11 -21q4-2 9 0l-1 3-8-.3-3 7-2-1 3-9Z" fill="#ba775b"/>
+      <path d="M-11 -30q6-4 10 1l1 3.5 2 2-2.5 1q-.2 4-4 3.5-5-.6-7-7Z" fill="#c48c68"/>
+      <path d="M-14-27q-2-9 5-11 7-2 9 7l-1 2q-7-.3-13 2Z" fill="#a36050"/>
+      <path d="M-14-27q6-3 14-3" fill="none" stroke="#cc9074" stroke-width="2.5"/>
+      <circle cx="-12" cy="-37" r="2.7" fill="#bd8067"/><circle cx="-2" cy="-26" r=".65" fill="#433b39"/>
+      <path id="twig" d="M6 -7 L23 -1" fill="none" stroke="#725c43" stroke-width="1.25"/>
+      <path id="writing-arm" d="M-4 -15 Q-3 -6 6 -7" fill="none" stroke="#385858" stroke-width="4.2"/>
+    </g>
+  </g>
+  <!-- Each pair shares one growth point. All spring details are hidden at rest. -->
+  <g id="spring-tips">
+    <g transform="translate(79 177) rotate(-16)"><use class="bud" href="#closed-bud" opacity="0"/><use class="bloom" href="#corolla" opacity="0"/></g>
+    <g transform="translate(48 61) rotate(-26) scale(.76)"><use class="bud" href="#closed-bud" opacity="0"/><use class="bloom" href="#corolla" opacity="0"/></g>
+    <g transform="translate(145 28) rotate(12) scale(.78)"><use class="bud" href="#closed-bud" opacity="0"/><use class="bloom" href="#corolla" opacity="0"/></g>
+    <g transform="translate(220 108) rotate(34) scale(.7)"><use class="bud" href="#closed-bud" opacity="0"/><use class="bloom" href="#corolla" opacity="0"/></g>
+    <g transform="translate(286 136) rotate(48) scale(.88)"><use class="bud" href="#closed-bud" opacity="0"/><use class="bloom" href="#corolla" opacity="0"/></g>
+  </g>
+  <g id="visitor" opacity="0">
+    <!-- Local origin is the bee's mouth, not the center of its abdomen. -->
+    <g stroke="#443832" stroke-width="1" stroke-linecap="round">
+      <path d="M-7-2C-15-10-12-14-8-11C-5-9-5-5-5-2Z" fill="#d7e9e5"/>
+      <path d="M-7-2C-13-6-19-7-17-3C-15 0-10 0-7-2Z" fill="#edf4ed"/>
+      <path d="M-2-1C-4-6-12-5-15-1C-12 4-5 5-2-1Z" fill="#dfaa47"/>
+      <path d="M-10-3.6Q-8 0-10 2.5M-6.8-3.5Q-5 0-6.8 2.4" fill="none" stroke-width="1.6"/>
+      <circle cx="-2.7" cy="-.9" r="2.3" fill="#443832"/>
+      <path d="M-2-2Q-2-5 0-5M-2 0L0 0" fill="none"/>
+    </g>
+  </g>
+  <!-- The canopy has one bold tip for each resource lane. -->
+  <circle cx="28" cy="130" r="17" fill="#1baf7a"/>
+  <path d="M82 24l19 31H63z" fill="#eb6834"/>
+  <rect x="167" y="25" width="31" height="31" rx="4" fill="#6250d6"/>
+  <path d="M270 48l21 21-21 21-21-21z" fill="#a23b8f"/>
+  <!-- Original ELIXIR Toxicology Community figure, carried by an orange diamond ornament. -->
+  <g transform="translate(214 197) scale(1.74)">
+    <path d="M0-23 23 0 0 23-23 0z" fill="#f47d20"/>
+    <g fill="#172642" transform="scale(.347) translate(-98.3 -98.3)">
+      <path d="M80.65,99c1.06-1.4,1.88-3.69,3.22-4,6.65-1.79,6.32-4.89,4-10.66a40.34,40.34,0,0,1-2.7-18.48c.74-6.7,7.58-10.64,13.73-10,5.83.6,12.49,6.89,12.21,13.06a44.74,44.74,0,0,1-3.79,16.53c-2.69,5.76-2.11,8.37,4.25,9.63,1.75.35,3.19,2.2,4.77,3.36l.15-.06-15.13,6.3c-.84-6.31-1.62-12.2-2.41-18.08l-1.33.06c-.59,5.37-1.19,10.74-2,17.81L80.43,98.77Z"/>
+      <path d="M82.92,98.72a24.19,24.19,0,0,0,2.88,2.93c3,2.17,6,4.21,12.21,9L87.39,119c11.21-3.93,11.27-3.94,12.52,9.29.3,3.2,0,6.45,0,11.37-2.77-2.55-4.57-4.09-6.25-5.76-6.63-6.64-13-13.49-19.9-19.9-3.79-3.55-5-7.85-2.71-11.81,2.47-4.24,7.1-5.64,12.06-3.26Z"/>
+      <path d="M115.63,98.72a25,25,0,0,1-2.89,2.93c-2.95,2.17-6,4.21-12.2,9q5.29,4.19,10.61,8.35c-11.2-3.93-11.27-3.94-12.52,9.29-.3,3.2,0,6.45,0,11.37,2.78-2.55,4.58-4.09,6.25-5.76,6.63-6.64,13.06-13.49,19.9-19.9,3.79-3.55,5-7.85,2.71-11.81-2.47-4.24-7.09-5.64-12-3.26Z"/>
+    </g>
+  </g>
+  <!-- Profile the snow to each ornament so its color still reads below the lip. -->
+  <g id="snow-caps" opacity="0" fill="#f6fbfe" stroke="#96adb9" stroke-width="1" stroke-linejoin="round">
+    <path d="M13 124Q15 114 23 113Q28 108 34 113Q40 114 43 122Q38 120 35 123Q32 126 29 122Q26 119 21 123Q17 126 13 124Z"/>
+    <path d="M72 40L79 25Q82 20 85 24L91 39Q87 36 85 39Q83 42 81 37Q79 34 76 39Q74 41 72 40Z"/>
+    <path d="M167 27Q166 22 172 23Q177 19 182 23Q188 20 193 23Q199 22 198 28L197 32Q193 29 190 31Q186 35 184 30Q181 27 178 31Q175 34 173 30Q170 29 167 32Z"/>
+    <path d="M257 60L267 49Q270 44 274 49L282 60Q279 58 276 61Q273 63 271 58Q269 55 265 59Q262 63 257 60Z"/>
+    <path d="M194 177L209 158Q214 152 219 158L234 176Q229 174 226 177Q222 180 220 174Q217 168 213 171Q208 177 205 174Q202 172 199 176Q196 179 194 177Z"/>
+  </g>
+  <!-- Two small gusts finish just above the upper surfaces. -->
+  <g fill="#edf5f8" stroke="#9aafbb" stroke-width=".75">
+    <g class="flurry" opacity="0"><circle cx="26" cy="113" r="2.3"/><circle cx="81" cy="24" r="1.6"/><circle cx="187" cy="23" r="2"/><circle cx="211" cy="156" r="2.2"/><circle cx="271" cy="48" r="1.8"/><circle cx="107" cy="202" r="1.4"/></g>
+    <g class="flurry" opacity="0" style="--lag: .52s"><circle cx="35" cy="116" r="1.6"/><circle cx="130" cy="135" r="2"/><circle cx="173" cy="24" r="1.5"/><circle cx="216" cy="157" r="1.6"/><circle cx="246" cy="210" r="1.8"/><circle cx="302" cy="121" r="2.2"/></g>
+  </g>
+  <script>
+    // Notify the embedding page after the entire year, including delayed leaves and buds.
+    if (parent !== window) requestAnimationFrame(() => {
+      Promise.allSettled(document.getAnimations().map(animation => animation.finished)).then(() => {
+        parent.postMessage('fairtox:seasons-finished', '*');
+      });
+    });
+  </script>
+</svg>

@@ -249,8 +249,8 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, sub-domains and relations.",
- "version": "1.5.7",
- "dateModified": "2026-12-07",
+ "version": "1.6.0",
+ "dateModified": "2026-12-14",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
   "@type": "schema:CreativeWork",
@@ -585,7 +585,7 @@
     "fic": "http://purl.org/np/RAoZsfUhNx4sYz-IXfsp1xPBH1-YgTGtHpp3BbMQtWHJg#PARCToxicology",
     "created": "2026-09-07T12:48:22Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-14",
+    "retrieved": "2026-12-15",
     "declarations": 74,
     "noChoice": [
      "A1.2-MD",
@@ -616,7 +616,7 @@
     "fic": "http://purl.org/np/RAgsbUg4xWCe6Jgjm6aDAiHiRqb4U6PYbrRvqO3PrDxTk#FAIR-AOPs",
     "created": "2025-07-14T13:50:02Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-14",
+    "retrieved": "2026-12-15",
     "declarations": 13,
     "noChoice": [
      "A1.2-D",
@@ -1391,7 +1391,7 @@
     },
     {
      "relation": "https://w3id.org/fair-tox/dataset#aop_wiki_id",
-     "hadRole": "implements"
+     "hadRole": "uses"
     },
     {
      "relation": "https://w3id.org/fair-tox/dataset#aopdevhandbook",
@@ -2064,7 +2064,7 @@
    "qualifiedRelation": [
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.a6dcff",
-     "hadRole": "implements"
+     "hadRole": "uses"
     }
    ]
   },
@@ -3768,6 +3768,18 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#drugmatrix",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
     }
    ],
    "fairsharing": {
@@ -8597,6 +8609,12 @@
      "hadRole": "Regulator"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ntv8pe",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 6221,
     "doi": "10.25504/FAIRsharing.4a5271",
@@ -9447,7 +9465,6 @@
      }
     ]
    },
-   "buildsOnFair": true,
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F1"
@@ -9461,11 +9478,11 @@
    "qualifiedRelation": [
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.2b0d92",
-     "hadRole": "related_to"
+     "hadRole": "uses"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
-     "hadRole": "implements"
+     "hadRole": "uses"
     }
    ],
    "fairsharing": {
@@ -9910,7 +9927,7 @@
    "qualifiedRelation": [
     {
      "relation": "https://w3id.org/fair-tox/dataset#fip_wizard",
-     "hadRole": "related_to"
+     "hadRole": "uses"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.343864",
@@ -16287,6 +16304,26 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.6k0kwd",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.kkdpxe",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -16910,7 +16947,7 @@
    "qualifiedRelation": [
     {
      "relation": "https://w3id.org/fair-tox/dataset#fip_wizard",
-     "hadRole": "related_to"
+     "hadRole": "uses"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.343864",
@@ -21057,7 +21094,7 @@
    "qualifiedRelation": [
     {
      "relation": "https://w3id.org/fair-tox/dataset#toxtemp",
-     "hadRole": "implements"
+     "hadRole": "uses"
     }
    ]
   },
@@ -21458,6 +21495,7 @@
    "url": "https://platform.vhp4safety.nl/",
    "description": "Central web application of the VHP4Safety project for human-based chemical safety assessment. It gives access to the tools, methods and data used in the project, such as AOP, QSPR, PBK and toxicogenomics tools, and shows them at work in three case studies: kidney, Parkinson's disease and thyroid.",
    "maintained": "active",
+   "buildsOnFair": true,
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
@@ -21466,6 +21504,48 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "In silico research"
+    }
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://w3id.org/fair-tox/dataset#aopwikirdf",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://w3id.org/fair-tox/dataset#rodaf",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://w3id.org/fair-tox/dataset#tess",
+     "hadRole": "uses"
+    },
+    {
+     "relation": "https://w3id.org/fair-tox/dataset#toxmcp",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://w3id.org/fair-tox/dataset#tta",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6s749p",
+     "hadRole": "uses"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.991d4e",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mtjvme",
+     "hadRole": "uses"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.wy4egf",
+     "hadRole": "uses"
     }
    ]
   },
@@ -22009,7 +22089,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-12-14",
+ "datePublished": "2026-12-15",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -22195,7 +22275,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "a65d482902769b9707302343c43d6f79d93bb76ade6ee6389fd36ddc3e38a901"
+    "checksumValue": "3c2a8d7e171e9cb173c8f90d72b4218f8c3a2fbd2ae6962e52f8fe2480022f58"
    }
   },
   {
@@ -22206,7 +22286,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "273a1a253ec4362d002fa3fafc48e6eda7ec8191920404231778e92fd97cde21"
+    "checksumValue": "d2f43657ffe57f88d69e83001af4fde214fdd18ea7d160d54787c54dd32bb7d5"
    }
   },
   {
@@ -22217,7 +22297,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "6b3f20eca7be8b042cb32cabe41c1ebaefb44797b0d45de3176c9a6782173144"
+    "checksumValue": "c8c25a1f77a81022969cb943ca30796075be6f1e3f4d0b9874c88dee312295f7"
    }
   }
  ],
@@ -22240,6 +22320,6 @@
     "name": "ELIXIR"
    }
   },
-  "sdDatePublished": "2026-12-07"
+  "sdDatePublished": "2026-12-14"
  }
 }

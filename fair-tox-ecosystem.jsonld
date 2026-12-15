@@ -249,8 +249,8 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, sub-domains and relations.",
- "version": "1.6.0",
- "dateModified": "2026-12-14",
+ "version": "1.7.0",
+ "dateModified": "2026-12-15",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
   "@type": "schema:CreativeWork",
@@ -1751,6 +1751,10 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
      "hadRole": "implements"
     },
@@ -1763,7 +1767,15 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ak8p5g",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.dj8nt8",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hkk309",
      "hadRole": "related_to"
     },
     {
@@ -1972,6 +1984,20 @@
     "I2",
     "I3"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4dvtcz",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.j9y503",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 874,
     "doi": "10.25504/FAIRsharing.mye76w",
@@ -2164,6 +2190,16 @@
    "principles": [
     "F4"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 2830,
     "doi": "10.25504/FAIRsharing.x38D2k",
@@ -2300,7 +2336,15 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6f7m6j",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.9qv71f",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ap169a",
      "hadRole": "implements"
     }
    ],
@@ -2405,6 +2449,10 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#bioschemas",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -2475,6 +2523,10 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#bioschemas",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -2545,6 +2597,10 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#bioschemas",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -2619,6 +2675,10 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#bioschemas",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -3049,6 +3109,14 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#bioschemas",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.8f9bbb",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -3117,6 +3185,10 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#bioschemas",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -3184,6 +3256,10 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#bioschemas",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -3281,7 +3357,39 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.6k0kwd",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.dj8nt8",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.e1byny",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.f3a3ca",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hkk309",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mya1ff",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
      "hadRole": "related_to"
     }
    ],
@@ -3399,6 +3507,14 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.ewjdq6",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -3492,6 +3608,16 @@
      "hadRole": "Regulator"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.9ATgeT",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 7183,
     "doi": "10.25504/FAIRsharing.f37bb6",
@@ -3575,6 +3701,12 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "In silico research"
+    }
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -3883,6 +4015,10 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.4dvtcz",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ATwSZG",
+     "hadRole": "implements"
     }
    ],
    "fairsharing": {
@@ -3965,6 +4101,12 @@
    ],
    "fsr": [
     "http://purl.org/np/RA4b-LIptEtHjOVWfK1uvEwd0s9NAWtKKEHTsXklIC6fU#CERIF"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "extends"
+    }
    ],
    "fsrNanopublication": [
     "http://purl.org/np/RAtv_q4s-8xxL_is8gV8GPDwoqVY550Omdvy9Rg0Liaqc"
@@ -4182,6 +4324,32 @@
    "fsr": [
     "https://w3id.org/np/RAiHZjVo32RyXg_i777br8u1oT-TW6ul20Xv5HAWszcis#ChEBI"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "extends"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAghq_pLHNlj9B-e4bEFbDvLiG5vI1p0smmGxljVXNA5M"
    ],
@@ -4335,6 +4503,48 @@
    ],
    "fsr": [
     "http://purl.org/np/RAVAVosrskaZNJP2MtoEkVlNJXyuY4hB5fW2D4jOb4OvQ#ChEMBL"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4dvtcz",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4ndncv",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ccaad2",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hkk309",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mye76w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
+    }
    ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAqMLXyLi3tvYwbnplInCasVa8IaFtuMFKqq9D9_PFEFE"
@@ -4545,8 +4755,20 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6s749p",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hxvt6c",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -4663,8 +4885,40 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4dvtcz",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4ndncv",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
     }
    ],
    "fairsharing": {
@@ -4777,6 +5031,24 @@
    "principles": [
     "I2",
     "I3"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qnkw45",
+     "hadRole": "related_to"
+    }
    ],
    "fairsharing": {
     "id": 1012,
@@ -5022,6 +5294,26 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#dsstox",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.9ATgeT",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.e1124d",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "implements"
     }
    ],
    "fairsharing": {
@@ -5137,6 +5429,16 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "Regulator"
+    }
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -5366,8 +5668,36 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6hna78",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.j9y503",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qnkw45",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.s1ne3g",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -6158,6 +6488,28 @@
    "principles": [
     "F4"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.me4qwe",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.t2e1ss",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RA4-353uWQVyW5KHPOdJdZZxo_759gRGH0WihON-6zF-A"
    ],
@@ -6375,8 +6727,12 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
-     "hadRole": "implements"
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -6837,6 +7193,16 @@
      "hadRole": "Regulator"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 4704,
     "doi": "10.25504/FAIRsharing.4b2234",
@@ -7026,6 +7392,12 @@
    "principles": [
     "I2",
     "I3"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    }
    ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAJYDv_YUzKBUC41PLE6I1kT9rghW26V9suL7u8c7C3z8"
@@ -7352,7 +7724,23 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.a55z32",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
      "hadRole": "implements"
     }
    ],
@@ -7616,6 +8004,20 @@
     "F3",
     "F4"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.x38D2k",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAYz0OKtabjcyS2CA4EvwaOkum8GVZ2HizX1yG8PFcFkQ"
    ],
@@ -7783,6 +8185,16 @@
    ],
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mtjvme",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mya1ff",
+     "hadRole": "related_to"
+    }
    ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAkBG_R35IH9FaPZ7jH5p9t_RsJPcoMSyvTPCA6mB3W5E"
@@ -7953,8 +8365,16 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.b5c52c",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.njqq5b",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
@@ -8055,6 +8475,10 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "extends"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
      "hadRole": "extends"
     },
@@ -8072,7 +8496,7 @@
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
-     "hadRole": "implements"
+     "hadRole": "extends"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.azqskx",
@@ -8199,6 +8623,20 @@
    ],
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6s749p",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.s1ne3g",
+     "hadRole": "related_to"
+    }
    ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAZ3b3mHDh5a0cKy9Ve1WjMTMjBaDoZ8eM0adnBvVtrIs"
@@ -8335,6 +8773,24 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "I2"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    }
    ],
    "fairsharing": {
     "id": 919,
@@ -8611,7 +9067,19 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4b2234",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.ntv8pe",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
      "hadRole": "related_to"
     }
    ],
@@ -9482,7 +9950,7 @@
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
-     "hadRole": "uses"
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -9647,6 +10115,12 @@
      "hadRole": "Regulator"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    }
+   ],
    "fairsharing": {
     "id": 512,
     "doi": "10.25504/FAIRsharing.6hna78",
@@ -9745,6 +10219,16 @@
    "principles": [
     "I2",
     "I3"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mtjvme",
+     "hadRole": "related_to"
+    }
    ],
    "fairsharing": {
     "id": 1498,
@@ -10291,6 +10775,28 @@
    "fsr": [
     "https://w3id.org/np/RAqEeg0TsBbCE6tdp3xdZifswbiUEOh8psfJ8LoD5zrDc#FS"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.8f9bbb",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.WWI10U",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "implements"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAQtsfhby3ZFYyM5tk5bWHpmBm412PvVUO9RJHjf02Hf8"
    ],
@@ -10404,6 +10910,36 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6945dq",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.g4z879",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.me4qwe",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "implements"
+    }
    ],
    "fairsharing": {
     "id": 1843,
@@ -10541,8 +11077,28 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.8f9bbb",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.WWI10U",
+     "hadRole": "profiles"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.a6dcff",
-     "hadRole": "implements"
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.cd2f9e",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "profiles"
     }
    ],
    "fairsharing": {
@@ -10623,6 +11179,12 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "Regulator"
+    }
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -10946,6 +11508,10 @@
    "qualifiedRelation": [
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.a55z32",
      "hadRole": "implements"
     }
    ],
@@ -11333,6 +11899,16 @@
     "I2",
     "I3"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAR0nyLWjNdvJmVmflQsbq5jLsbUmjfzVCwHKQvFvPzR8"
    ],
@@ -11482,6 +12058,24 @@
    ],
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.me4qwe",
+     "hadRole": "implements"
+    }
    ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAS7YOT5t3WJCIQgv2P_67c13qS1Xn6L2E3VLwJyvJcwI"
@@ -12250,6 +12844,20 @@
    "principles": [
     "F4"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.s1ne3g",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAuSX9oWMcrtlHQLeYB4S5dTOQ5pxJzGp6mogjKJwVXTw"
    ],
@@ -12598,12 +13206,6 @@
    "principles": [
     "F2"
    ],
-   "qualifiedRelation": [
-    {
-     "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
-     "hadRole": "extends"
-    }
-   ],
    "fairsharing": {
     "id": 1501,
     "doi": "10.25504/FAIRsharing.yhLgTV",
@@ -12756,6 +13358,10 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "profiles"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
      "hadRole": "profiles"
     },
@@ -12774,6 +13380,10 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.qnkw45",
      "hadRole": "profiles"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.yhLgTV",
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -13350,6 +13960,12 @@
    "fsr": [
     "http://purl.org/np/RAQKjgd7Ug9xSo4J0REW_AHGOJyaF9-ydj60nunqQ0qVg#JSON-LD"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "http://purl.org/np/RAnRDe5tB9qKa67_GjDBPz5ufvBHO9HAnM1xKB5lsIyF4"
    ],
@@ -13498,6 +14114,10 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
      "hadRole": "implements"
     }
@@ -13610,15 +14230,15 @@
    "qualifiedRelation": [
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.32b10v",
-     "hadRole": "implements"
+     "hadRole": "extends"
     },
     {
-     "relation": "https://doi.org/10.25504/FAIRsharing.6k0kwd",
+     "relation": "https://doi.org/10.25504/FAIRsharing.5hc8vt",
      "hadRole": "related_to"
     },
     {
-     "relation": "https://doi.org/10.25504/FAIRsharing.x964fb",
-     "hadRole": "deprecates"
+     "relation": "https://doi.org/10.25504/FAIRsharing.mtjvme",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -13794,8 +14414,20 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.82f7b4",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -13897,6 +14529,16 @@
    ],
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "implements"
+    }
    ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAJjPRaIteP-in0zizP7SC6ZCgFDzRAEVbh0X0XJXMjtY"
@@ -14097,6 +14739,12 @@
    "fsr": [
     "http://purl.org/np/RAt0hUGI9DUyQvTyIorbdbHDHKItMHif6GjSoIYUYvNxM#MeSH"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "http://purl.org/np/RAt0hUGI9DUyQvTyIorbdbHDHKItMHif6GjSoIYUYvNxM"
    ],
@@ -14236,6 +14884,10 @@
    "qualifiedRelation": [
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
      "hadRole": "implements"
     }
    ],
@@ -14573,6 +15225,10 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.5hc8vt",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -14699,6 +15355,14 @@
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.53gp75",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ak8p5g",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mtjvme",
      "hadRole": "related_to"
     }
    ],
@@ -14840,6 +15504,10 @@
    },
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Supporting-Resource",
    "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.27tnee",
+     "hadRole": "related_to"
+    },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.9qv71f",
      "hadRole": "related_to"
@@ -15299,8 +15967,28 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.87ccfd",
+     "hadRole": "profiles"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.WWI10U",
+     "hadRole": "profiles"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "profiles"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
-     "hadRole": "uses"
+     "hadRole": "extends"
     }
    ],
    "fairsharing": {
@@ -15808,7 +16496,43 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4c0b6b",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4dvtcz",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4ndncv",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6hna78",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.azqskx",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.j9y503",
      "hadRole": "implements"
     }
    ],
@@ -15925,6 +16649,12 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "Regulator"
+    }
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -16488,6 +17218,10 @@
     {
      "relation": "https://w3id.org/fair-tox/dataset#oht",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -16666,6 +17400,24 @@
    "fsr": [
     "http://purl.org/np/RA1MzU1MPio-mtLzm1P7zfTBSMnTNc2I8HLNARhPjpif8#ORCID"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.2abjs5",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.me4qwe",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.t2e1ss",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.wy4egf",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "http://purl.org/np/RAtIFnvA0nuTJjr4QEBw8j_CNW-8D7xLAC42qLxSZqDMo"
    ],
@@ -16742,6 +17494,20 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.me4qwe",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
+     "hadRole": "related_to"
+    }
    ],
    "fairsharing": {
     "id": 2181,
@@ -16821,8 +17587,12 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.df383c",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
-     "hadRole": "implements"
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -17560,6 +18330,12 @@
      "hadRole": "Regulator"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 5653,
     "doi": "10.25504/FAIRsharing.b71e74",
@@ -17674,6 +18450,16 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.fx0mw7",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hkk309",
+     "hadRole": "related_to"
+    }
    ],
    "fairsharing": {
     "id": 1863,
@@ -17878,6 +18664,16 @@
     "I2",
     "I3"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    }
+   ],
    "fairsharing": {
     "id": 1229,
     "doi": "10.25504/FAIRsharing.4ndncv",
@@ -18058,8 +18854,36 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6s749p",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.96f3gm",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.9ATgeT",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.mye76w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qnkw45",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
+     "hadRole": "related_to"
     }
    ],
    "fairsharing": {
@@ -18331,6 +19155,16 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "In silico research"
+    }
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.WWI10U",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
     }
    ],
    "fairsharing": {
@@ -18885,6 +19719,12 @@
    "fsr": [
     "http://purl.org/np/RAFP-uWPTN5u2kPR8pYeIgdbwyP1_KYZgoogYIv0Wp-fQ#ROR"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.PB6595",
+     "hadRole": "related_to"
+    }
+   ],
    "fsrNanopublication": [
     "http://purl.org/np/RAG6QURkgCCpJnr2Omx1dHA9j7AatPO4Kc1EIfhhg3LyE"
    ],
@@ -18989,12 +19829,6 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F1"
-   ],
-   "qualifiedRelation": [
-    {
-     "relation": "https://doi.org/10.25504/FAIRsharing.hkk309",
-     "hadRole": "related_to"
-    }
    ],
    "fairsharing": {
     "id": 538,
@@ -19257,6 +20091,16 @@
     "F2",
     "I2"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.8f9bbb",
+     "hadRole": "extends"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "extends"
+    }
+   ],
    "fairsharing": {
     "id": 1024,
     "doi": "10.25504/FAIRsharing.hzdzq8",
@@ -19376,7 +20220,15 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.27tnee",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.9qv71f",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ap169a",
      "hadRole": "related_to"
     }
    ],
@@ -19627,7 +20479,7 @@
    "qualifiedRelation": [
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
-     "hadRole": "uses"
+     "hadRole": "extends"
     }
    ],
    "fairsharing": {
@@ -19873,6 +20725,28 @@
      "hadRole": "In silico research"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.amcv1e",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 2085,
     "doi": "10.25504/FAIRsharing.psn0h2",
@@ -20009,6 +20883,10 @@
    "qualifiedRelation": [
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.ntv8pe",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.wYScsE",
      "hadRole": "related_to"
     }
    ],
@@ -20396,7 +21274,6 @@
      }
     ]
    },
-   "buildsOnFair": true,
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
@@ -20405,12 +21282,6 @@
     {
      "@type": "prov:Attribution",
      "hadRole": "In silico research"
-    }
-   ],
-   "qualifiedRelation": [
-    {
-     "relation": "https://doi.org/10.25504/FAIRsharing.2abjs5",
-     "hadRole": "extends"
     }
    ],
    "fairsharing": {
@@ -21205,6 +22076,28 @@
    "fsr": [
     "http://purl.org/np/RAT8JraaK8NUg89sUA5I8lJd-FyRfDvaDadRRJm_oC_nU#UBERON"
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.284e1z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4ndncv",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "extends"
+    }
+   ],
    "fsrNanopublication": [
     "https://w3id.org/np/RA0B68Nh4bbEffx2drdKk1mu4Bd46JBuPat0H3s05yH3M"
    ],
@@ -21357,7 +22250,39 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.4ndncv",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6s749p",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.87ccfd",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.e1byny",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
      "hadRole": "implements"
     }
    ],
@@ -21588,8 +22513,24 @@
    ],
    "qualifiedRelation": [
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.9ATgeT",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.PB6595",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -21658,6 +22599,44 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6s749p",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.6xq0ee",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.96f3gm",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.fx0mw7",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.kkdpxe",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.s1ne3g",
+     "hadRole": "related_to"
+    }
    ],
    "fairsharing": {
     "id": 1698,
@@ -21780,6 +22759,20 @@
    ],
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.20sbr9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.WWI10U",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    }
    ],
    "fsrNanopublication": [
     "https://w3id.org/np/RAkBKXLlUPKLtx7zmRS1kYZFWLSoG0XCeG4nZWbGCzjfs"
@@ -21970,6 +22963,28 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
+   ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.8f9bbb",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.WWI10U",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hzdzq8",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.me4qwe",
+     "hadRole": "implements"
+    }
    ],
    "fairsharing": {
     "id": 2358,
@@ -22275,7 +23290,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "3c2a8d7e171e9cb173c8f90d72b4218f8c3a2fbd2ae6962e52f8fe2480022f58"
+    "checksumValue": "7201335bd8d6eca9e1d0b01c054bb8f0810dbc29f05e06b91d0f75849a354a0b"
    }
   },
   {
@@ -22286,7 +23301,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "d2f43657ffe57f88d69e83001af4fde214fdd18ea7d160d54787c54dd32bb7d5"
+    "checksumValue": "337fd11118d88acada6bf7c81bf71501f7498983a2e43d29ff4cf8655413908a"
    }
   },
   {
@@ -22297,7 +23312,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "c8c25a1f77a81022969cb943ca30796075be6f1e3f4d0b9874c88dee312295f7"
+    "checksumValue": "8247f3c33b84b54b66fb81ac6f86e0cd0954d5fa2f510ce339fc0d42ecf6b4cc"
    }
   }
  ],
@@ -22320,6 +23335,6 @@
     "name": "ELIXIR"
    }
   },
-  "sdDatePublished": "2026-12-14"
+  "sdDatePublished": "2026-12-15"
  }
 }

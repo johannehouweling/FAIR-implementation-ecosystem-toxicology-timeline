@@ -248,8 +248,8 @@
  "@id": "https://w3id.org/fair-tox/dataset",
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
- "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, sub-domains and relations.",
- "version": "1.7.5",
+ "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, subdomains and relations.",
+ "version": "1.7.6",
  "dateModified": "2026-12-15",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -573,7 +573,7 @@
  ],
  "sources": {
   "fairsharing": {
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-21",
    "members": 74
   },
   "fip": {
@@ -585,7 +585,7 @@
     "fic": "http://purl.org/np/RAoZsfUhNx4sYz-IXfsp1xPBH1-YgTGtHpp3BbMQtWHJg#PARCToxicology",
     "created": "2026-09-07T12:48:22Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-18",
+    "retrieved": "2026-12-21",
     "declarations": 74,
     "noChoice": [
      "A1.2-MD",
@@ -616,7 +616,7 @@
     "fic": "http://purl.org/np/RAgsbUg4xWCe6Jgjm6aDAiHiRqb4U6PYbrRvqO3PrDxTk#FAIR-AOPs",
     "created": "2025-07-14T13:50:02Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-18",
+    "retrieved": "2026-12-21",
     "declarations": 13,
     "noChoice": [
      "A1.2-D",
@@ -795,7 +795,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -890,7 +890,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -1664,7 +1664,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -1849,7 +1849,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -2058,7 +2058,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -2284,7 +2284,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -2380,7 +2380,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -2478,7 +2478,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -2552,7 +2552,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -2626,7 +2626,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -2708,7 +2708,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3066,7 +3066,7 @@
       3680
      ]
     ],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3142,7 +3142,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3214,7 +3214,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3284,7 +3284,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3440,7 +3440,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3548,7 +3548,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3641,7 +3641,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3736,7 +3736,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3801,7 +3801,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -3966,7 +3966,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4045,7 +4045,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4135,7 +4135,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4229,7 +4229,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4417,7 +4417,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4609,7 +4609,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4699,7 +4699,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4807,7 +4807,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -4973,7 +4973,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -5086,7 +5086,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -5212,7 +5212,7 @@
       1537
      ]
     ],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -5359,7 +5359,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -5459,7 +5459,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -5828,7 +5828,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -5953,7 +5953,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -6073,7 +6073,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -6380,7 +6380,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -6549,7 +6549,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -6634,7 +6634,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -6757,7 +6757,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -6859,7 +6859,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -6937,7 +6937,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -7118,7 +7118,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -7243,7 +7243,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -7343,7 +7343,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -7426,7 +7426,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -7831,7 +7831,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -8077,7 +8077,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -8287,7 +8287,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -8413,7 +8413,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -8539,7 +8539,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -8704,7 +8704,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -8840,7 +8840,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -8925,7 +8925,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -9117,7 +9117,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -9257,7 +9257,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -9459,7 +9459,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -9740,7 +9740,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -9882,7 +9882,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -9985,7 +9985,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -10157,7 +10157,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -10278,7 +10278,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -10358,7 +10358,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -10679,7 +10679,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -10871,7 +10871,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -10969,7 +10969,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -11125,7 +11125,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -11213,7 +11213,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -11610,7 +11610,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -11727,7 +11727,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -11988,7 +11988,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12103,7 +12103,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12204,7 +12204,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12310,7 +12310,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12385,7 +12385,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12470,7 +12470,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12565,7 +12565,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12681,7 +12681,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12770,7 +12770,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -12917,7 +12917,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13000,7 +13000,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13084,7 +13084,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13258,7 +13258,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13457,7 +13457,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13608,7 +13608,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13814,7 +13814,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13909,7 +13909,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -13993,7 +13993,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -14161,7 +14161,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -14285,7 +14285,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -14462,7 +14462,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -14587,7 +14587,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -14676,7 +14676,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -14784,7 +14784,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -14970,7 +14970,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -15159,7 +15159,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -15259,7 +15259,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -15437,7 +15437,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -15561,7 +15561,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -15694,7 +15694,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -15781,7 +15781,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -16019,7 +16019,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -16214,7 +16214,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -16411,7 +16411,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -16599,7 +16599,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -16679,7 +16679,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -16901,7 +16901,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -17131,7 +17131,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -17256,7 +17256,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -17449,7 +17449,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -17537,7 +17537,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -17622,7 +17622,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -18355,7 +18355,7 @@
     "domains": [],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -18537,7 +18537,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -18778,7 +18778,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -18934,7 +18934,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -19030,7 +19030,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -19259,7 +19259,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -19332,7 +19332,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -19468,7 +19468,7 @@
       5708
      ]
     ],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -19756,7 +19756,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -19886,7 +19886,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20048,7 +20048,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20129,7 +20129,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20260,7 +20260,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20425,7 +20425,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20518,7 +20518,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20626,7 +20626,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20811,7 +20811,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -20918,7 +20918,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -21121,7 +21121,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -21617,7 +21617,7 @@
       7183
      ]
     ],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    },
    "resource": [
     "https://doi.org/10.25504/FAIRsharing.1x53qk",
@@ -21835,7 +21835,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -22132,7 +22132,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -22382,7 +22382,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -22554,7 +22554,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -22666,7 +22666,7 @@
     ],
     "inCollection": true,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -22800,7 +22800,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -22923,7 +22923,7 @@
     "domains": [],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   },
   {
@@ -23014,7 +23014,7 @@
     ],
     "inCollection": false,
     "associations": [],
-    "retrieved": "2026-12-14"
+    "retrieved": "2026-12-21"
    }
   }
  ],
@@ -23104,7 +23104,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-12-18",
+ "datePublished": "2026-12-19",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -23152,7 +23152,7 @@
    "@type": "schema:PropertyValue",
    "name": "origin",
    "propertyID": "http://schema.org/about",
-   "description": "Where the resource comes from, what it was made for: generic FAIR, generic life-science or toxicology infrastructure."
+   "description": "Where the resource comes from, what it was made for: generic FAIR, generic life science or toxicology infrastructure."
   },
   {
    "@type": "schema:PropertyValue",
@@ -23164,7 +23164,7 @@
    "@type": "schema:PropertyValue",
    "name": "subdomains",
    "propertyID": "http://schema.org/about",
-   "description": "Toxicology sub-domains the resource serves."
+   "description": "Toxicology subdomains the resource serves."
   },
   {
    "@type": "schema:PropertyValue",
@@ -23312,7 +23312,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "b06dac637427508b30c36dcd99f248868bf7282e15541e2ed9222fdfd448c20b"
+    "checksumValue": "f6f5befa32604375164e5f4fff45d7ec33b288aca40d9ede2e3e4168d0e054e6"
    }
   }
  ],

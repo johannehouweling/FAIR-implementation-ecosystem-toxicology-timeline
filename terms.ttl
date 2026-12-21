@@ -15,7 +15,7 @@
 <https://w3id.org/fair-tox/terms> a owl:Ontology ;
     rdfs:label "Terms of the FAIR implementation ecosystem for toxicology" ;
     dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
-    owl:versionInfo "1.7.5" .
+    owl:versionInfo "1.7.6" .
 
 terms:deprecates a schema:DefinedTerm,
         skos:Concept ;
@@ -176,7 +176,7 @@ terms:subdomains-values a schema:DefinedTermSet,
         skos:ConceptScheme ;
     dct:conformsTo <https://w3id.org/cdif/conceptscheme/1.1> ;
     schema:name "subdomains values" ;
-    skos:definition "Toxicology sub-domains that a resource serves, where no outside concept exists." ;
+    skos:definition "Toxicology subdomains that a resource serves, where no outside concept exists." ;
     skos:hasTopConcept terms:subdomains-conventional-toxicology ;
     skos:prefLabel "subdomains values" .
 

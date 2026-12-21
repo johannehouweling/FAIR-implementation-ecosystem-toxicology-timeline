@@ -34,7 +34,7 @@
    "dct:license": {
     "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
    },
-   "owl:versionInfo": "1.7.5",
+   "owl:versionInfo": "1.7.6",
    "rdfs:label": "Terms of the FAIR implementation ecosystem for toxicology"
   },
   {
@@ -409,7 +409,7 @@
     "@id": "https://w3id.org/cdif/conceptscheme/1.1"
    },
    "schema:name": "subdomains values",
-   "skos:definition": "Toxicology sub-domains that a resource serves, where no outside concept exists.",
+   "skos:definition": "Toxicology subdomains that a resource serves, where no outside concept exists.",
    "skos:hasTopConcept": {
     "@id": "terms:subdomains-conventional-toxicology"
    },

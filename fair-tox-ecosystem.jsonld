@@ -249,8 +249,8 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, subdomains and relations.",
- "version": "1.7.6",
- "dateModified": "2026-12-15",
+ "version": "1.8.0",
+ "dateModified": "2026-12-22",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
   "@type": "schema:CreativeWork",
@@ -585,7 +585,7 @@
     "fic": "http://purl.org/np/RAoZsfUhNx4sYz-IXfsp1xPBH1-YgTGtHpp3BbMQtWHJg#PARCToxicology",
     "created": "2026-09-07T12:48:22Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-21",
+    "retrieved": "2026-12-22",
     "declarations": 74,
     "noChoice": [
      "A1.2-MD",
@@ -616,7 +616,7 @@
     "fic": "http://purl.org/np/RAgsbUg4xWCe6Jgjm6aDAiHiRqb4U6PYbrRvqO3PrDxTk#FAIR-AOPs",
     "created": "2025-07-14T13:50:02Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-21",
+    "retrieved": "2026-12-22",
     "declarations": 13,
     "noChoice": [
      "A1.2-D",
@@ -6096,6 +6096,9 @@
    ],
    "creatorType": [
     "Regulator"
+   ],
+   "subdomains": [
+    "conventional toxicology"
    ],
    "dateReleased": "2001",
    "dateSource": "https://web.archive.org/web/20010424075725/http://ecvam-sis.jrc.it:80/",
@@ -11751,6 +11754,9 @@
    "creatorType": [
     "Regulator"
    ],
+   "subdomains": [
+    "conventional toxicology"
+   ],
    "dateAdopted": "2018-12-10",
    "dateSource": "https://doi.org/10.1787/9789264304796-en",
    "creator": "OECD",
@@ -11786,6 +11792,9 @@
    ],
    "creatorType": [
     "Regulator"
+   ],
+   "subdomains": [
+    "conventional toxicology"
    ],
    "dateAdopted": "1981-05-12",
    "dateSource": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0194",
@@ -12493,6 +12502,9 @@
    ],
    "creatorType": [
     "Regulator"
+   ],
+   "subdomains": [
+    "conventional toxicology"
    ],
    "dateReleased": "2000",
    "dateSource": "https://web.archive.org/web/20000916034110/http://www.lua.nrw.de/igsstat/startigs.htm",
@@ -23104,7 +23116,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-12-19",
+ "datePublished": "2026-12-22",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -23290,7 +23302,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "7201335bd8d6eca9e1d0b01c054bb8f0810dbc29f05e06b91d0f75849a354a0b"
+    "checksumValue": "140b9adedddf1d0d39c4897c4f619be744ac69d7eea7841f0ec3a3fcd3a81c5d"
    }
   },
   {
@@ -23312,7 +23324,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "f6f5befa32604375164e5f4fff45d7ec33b288aca40d9ede2e3e4168d0e054e6"
+    "checksumValue": "3c0fe55d12e990ae3924828fd54734299e9d3ae436f3d6ec4af5a34a007c06cb"
    }
   }
  ],
@@ -23335,6 +23347,6 @@
     "name": "ELIXIR"
    }
   },
-  "sdDatePublished": "2026-12-15"
+  "sdDatePublished": "2026-12-22"
  }
 }

@@ -249,8 +249,8 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, subdomains and relations.",
- "version": "1.8.0",
- "dateModified": "2026-12-22",
+ "version": "1.9.0",
+ "dateModified": "2026-12-23",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
   "@type": "schema:CreativeWork",
@@ -585,7 +585,7 @@
     "fic": "http://purl.org/np/RAoZsfUhNx4sYz-IXfsp1xPBH1-YgTGtHpp3BbMQtWHJg#PARCToxicology",
     "created": "2026-09-07T12:48:22Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-22",
+    "retrieved": "2026-12-23",
     "declarations": 74,
     "noChoice": [
      "A1.2-MD",
@@ -616,7 +616,7 @@
     "fic": "http://purl.org/np/RAgsbUg4xWCe6Jgjm6aDAiHiRqb4U6PYbrRvqO3PrDxTk#FAIR-AOPs",
     "created": "2025-07-14T13:50:02Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-22",
+    "retrieved": "2026-12-23",
     "declarations": 13,
     "noChoice": [
      "A1.2-D",
@@ -3515,6 +3515,10 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.nx58jg",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.x38D2k",
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -4670,6 +4674,16 @@
      "hadRole": "Regulator"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "implements"
+    }
+   ],
    "fairsharing": {
     "id": 6260,
     "doi": "10.25504/FAIRsharing.b5a070",
@@ -5300,12 +5314,20 @@
      "hadRole": "related_to"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ab25e3",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
      "hadRole": "implements"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.e1124d",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hxvt6c",
+     "hadRole": "implements"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
@@ -5672,6 +5694,10 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.6hna78",
      "hadRole": "implements"
     },
@@ -5690,6 +5716,10 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "implements"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.s1ne3g",
@@ -6511,6 +6541,10 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.t2e1ss",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.wy4egf",
+     "hadRole": "related_to"
     }
    ],
    "fsrNanopublication": [
@@ -6729,6 +6763,10 @@
     }
    ],
    "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ab25e3",
+     "hadRole": "related_to"
+    },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
      "hadRole": "related_to"
@@ -8372,6 +8410,10 @@
      "hadRole": "related_to"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.c26a4e",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.njqq5b",
      "hadRole": "implements"
     },
@@ -8381,6 +8423,10 @@
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
      "hadRole": "implements"
     }
    ],
@@ -9080,6 +9126,10 @@
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
      "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
+     "hadRole": "implements"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
@@ -12545,6 +12595,12 @@
      "hadRole": "Regulator"
     }
    ],
+   "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
+    }
+   ],
    "fairsharing": {
     "id": 5654,
     "doi": "10.25504/FAIRsharing.801285",
@@ -12857,6 +12913,10 @@
     "F4"
    ],
    "qualifiedRelation": [
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.1gr4tz",
+     "hadRole": "implements"
+    },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.62qk8w",
      "hadRole": "implements"
@@ -16536,6 +16596,10 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.8f9bbb",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.atygwy",
      "hadRole": "implements"
     },
@@ -17229,6 +17293,10 @@
    "qualifiedRelation": [
     {
      "relation": "https://w3id.org/fair-tox/dataset#oht",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
      "hadRole": "implements"
     },
     {
@@ -18469,6 +18537,10 @@
      "hadRole": "related_to"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.hkk309",
      "hadRole": "related_to"
     }
@@ -19176,6 +19248,14 @@
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.hFLKCn",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.hxvt6c",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
      "hadRole": "implements"
     }
    ],
@@ -20747,12 +20827,40 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.96f3gm",
+     "hadRole": "related_to"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.amcv1e",
      "hadRole": "implements"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
      "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.dk451a",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.fbbcf8",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.fc4807",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.h3tjtr",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qt3w7z",
+     "hadRole": "related_to"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.s1ne3g",
+     "hadRole": "related_to"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.tfj7gt",
@@ -22537,7 +22645,19 @@
      "hadRole": "implements"
     },
     {
+     "relation": "https://doi.org/10.25504/FAIRsharing.ddk9t9",
+     "hadRole": "implements"
+    },
+    {
      "relation": "https://doi.org/10.25504/FAIRsharing.p77ph9",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.qv4b3c",
+     "hadRole": "implements"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.r7Kwy7",
      "hadRole": "implements"
     },
     {
@@ -23116,7 +23236,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-12-22",
+ "datePublished": "2026-12-23",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -23313,7 +23433,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "337fd11118d88acada6bf7c81bf71501f7498983a2e43d29ff4cf8655413908a"
+    "checksumValue": "8147bb1efeb0a211ed91de4c7d89925cd5c6a5554ac0fb188b7d7a75c09bddba"
    }
   },
   {
@@ -23324,7 +23444,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "3c0fe55d12e990ae3924828fd54734299e9d3ae436f3d6ec4af5a34a007c06cb"
+    "checksumValue": "c805fa9f31fd44bee11771c1637d4ba60e26701d7fc0e5439d36ddba688b6490"
    }
   }
  ],
@@ -23347,6 +23467,6 @@
     "name": "ELIXIR"
    }
   },
-  "sdDatePublished": "2026-12-22"
+  "sdDatePublished": "2026-12-23"
  }
 }

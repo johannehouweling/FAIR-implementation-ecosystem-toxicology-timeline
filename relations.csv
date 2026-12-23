@@ -81,6 +81,7 @@ biostudies,deprecates,arrayexpress
 biostudies,related_to,biosd
 biostudies,implements,doi
 biostudies,related_to,orcid
+biostudies,related_to,bioimage_archive
 biu,related_to,norman_susdat
 biu,related_to,cas_rn
 blood_exposome_db,related_to,pubchem
@@ -107,6 +108,8 @@ chembl,related_to,cellosaurus
 chembl,implements,bao
 chembl,implements,rdf
 chembl,related_to,pubchem
+cheminfo,implements,inchi
+cheminfo,implements,cas_rn
 chemspider,related_to,wikidata
 chemspider,implements,inchi
 chemspider,implements,mdl_molfile_format
@@ -126,18 +129,22 @@ clo,extends,owl
 clo,related_to,mesh
 comptox,related_to,dsstox
 comptox,related_to,norman_susdat
+comptox,related_to,echa_chem_reach
 comptox,implements,inchi
 comptox,related_to,epa_integrated_risk_information
+comptox,implements,mdl_molfile_format
 comptox,implements,smiles
 comptox,implements,cas_rn
 cosing,related_to,inchi
 cosing,related_to,cas_rn
 ctd,implements,uberon
+ctd,implements,chebi
 ctd,implements,exo
 ctd,implements,go
 ctd,implements,cl
 ctd,implements,mesh
 ctd,related_to,pubchem
+ctd,implements,cas_rn
 ctd,related_to,uniprot
 ctd,related_to,comptox
 dbzach,implements,miame
@@ -149,6 +156,8 @@ dryad,implements,schemadotorg
 dryad,implements,datacite_metadata_scheme
 dryad,related_to,orcid
 dryad,related_to,harvard_dataverse_repository
+dryad,related_to,zenodo
+ec_inventory,related_to,echa_chem_reach
 ec_inventory,related_to,inchi
 ec_inventory,related_to,cas_rn
 echemportal,related_to,apvma_cr
@@ -207,9 +216,11 @@ enm_db,implements,opentox
 enm_db,implements,enm_ont
 enm_db,implements,isatab
 enm_db,related_to,euon
+enm_db,implements,european_registry_of_materials
 enm_db,implements,isatabnano
 enm_db,related_to,orcid
 enm_db,implements,rdf
+enm_db,implements,smiles
 enm_ont,extends,experimental_factor_ontology_efo
 enm_ont,extends,obi
 enm_ont,extends,uberon
@@ -229,6 +240,7 @@ envo,extends,owl
 epa_chemview,related_to,ecotox
 epa_chemview,related_to,cebs
 epa_chemview,related_to,pubchem
+epa_chemview,implements,cas_rn
 epa_chemview,related_to,comptox
 epa_substance_registry_services,implements,cas_rn
 erm_id_db,uses,google_datasetsearch
@@ -275,6 +287,8 @@ harvard_dataverse_repository,implements,schemadotorg
 harvard_dataverse_repository,implements,datacite_metadata_scheme
 hgnc,related_to,isatab
 https,extends,http
+igs,related_to,pubchem
+intact,implements,experimental_factor_ontology_efo
 intact,implements,chebi
 intact,implements,go
 intact,related_to,uniprot
@@ -337,6 +351,7 @@ obo,implements,pro
 obo,implements,chebi
 obo,implements,exo
 obo,implements,go
+obo,implements,json_ld
 obo,implements,owl
 obo,implements,envo
 obo,implements,cl
@@ -351,6 +366,7 @@ oorf,related_to,pubchem
 oorf,related_to,smiles
 oorf,related_to,cas_rn
 openfoodtox,implements,oht
+openfoodtox,implements,smiles
 openfoodtox,related_to,cas_rn
 orcid,related_to,fairsharing
 orcid,implements,datacite_metadata_scheme
@@ -366,6 +382,7 @@ parcfip,implements,fipwiz
 pbk,profiles,sbml
 portail_substances_chimiques_psc,related_to,inchi
 pride,related_to,ensembl
+pride,implements,doi
 pride,related_to,cellosaurus
 pro,related_to,go
 pro,extends,owl
@@ -380,6 +397,8 @@ pubchem,implements,smiles
 pubchem,related_to,comptox
 qsardb,implements,fairprinc
 qsardb,implements,doi
+qsardb,implements,mdl_molfile_format
+qsardb,implements,smiles
 rdmtox,extends,rdmkit
 readedtest,related_to,gd211
 readedtest,related_to,toxtemp
@@ -396,8 +415,15 @@ simpletox,related_to,arraytrack
 sparql,extends,rdf
 t3db,implements,chebi
 t3db,implements,go
+t3db,related_to,chemspider
 t3db,implements,hgnc
 t3db,implements,inchi
+t3db,related_to,massbank_eu
+t3db,related_to,expexplorer
+t3db,related_to,ipcs_inchem
+t3db,related_to,ctd
+t3db,related_to,pubchem
+t3db,related_to,uniprot
 t3db,related_to,comptox
 tbc,related_to,cebs
 tbc,related_to,miate
@@ -434,7 +460,10 @@ vhp4safety_platform,uses,zenodo
 wikidata,implements,chebi
 wikidata,related_to,norman_susdat
 wikidata,implements,qid
+wikidata,implements,inchi
 wikidata,implements,rdf
+wikidata,implements,smiles
+wikidata,implements,cas_rn
 wikidata,related_to,comptox
 wikipathways,implements,bioschemas_dataset_profile
 wikipathways,implements,chebi

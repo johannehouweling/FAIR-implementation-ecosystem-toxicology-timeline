@@ -249,7 +249,7 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, subdomains and relations.",
- "version": "1.9.0",
+ "version": "1.10.0",
  "dateModified": "2026-12-23",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -585,7 +585,7 @@
     "fic": "http://purl.org/np/RAoZsfUhNx4sYz-IXfsp1xPBH1-YgTGtHpp3BbMQtWHJg#PARCToxicology",
     "created": "2026-09-07T12:48:22Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-23",
+    "retrieved": "2026-12-24",
     "declarations": 74,
     "noChoice": [
      "A1.2-MD",
@@ -616,7 +616,7 @@
     "fic": "http://purl.org/np/RAgsbUg4xWCe6Jgjm6aDAiHiRqb4U6PYbrRvqO3PrDxTk#FAIR-AOPs",
     "created": "2025-07-14T13:50:02Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-23",
+    "retrieved": "2026-12-24",
     "declarations": 13,
     "noChoice": [
      "A1.2-D",
@@ -662,9 +662,9 @@
    "Toxicology": "Made for toxicology, including toxicology instances of generic resources."
   },
   "phase": {
-   "Data generation": "Supports the planning of individual toxicology studies, the recording of their results and study context (metadata, protocols, data processing) and the deposition of study-level datasets linked to that context.",
-   "Data integration": "Supports the linking of existing research output from different studies across test systems, stressors, exposures and endpoints, with mechanistic knowledge and models; includes the derivative objects this produces.",
-   "Regulatory assessment": "Supports the reporting of studies for regulatory submission and the identification and evaluation of toxicology research outputs for a specified regulatory question."
+   "Data generation": "planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context.",
+   "Data integration": "harmonising and combining research outputs across studies, test systems, stressors, exposures and endpoints, and linking these outputs to mechanistic knowledge and computational models.",
+   "Regulatory assessment": "identifying, evaluating and reporting toxicological evidence and associated methods in relation to a specific regulatory question."
   },
   "creatorType": {
    "Wet-lab research": "Made by experimental (wet-lab) researchers, mostly academic.",
@@ -674,9 +674,9 @@
   "lane": {
    "Generic infrastructure": "Resources not specific to a research domain.",
    "Life sciences infrastructure": "Life-science resources, not specific to toxicology, that toxicology uses.",
-   "Data generation": "Toxicology resources whose earliest phase is data generation; it supports the planning of individual toxicology studies, the recording of their results and study context (metadata, protocols, data processing) and the deposition of study-level datasets linked to that context.",
-   "Data integration": "Toxicology resources whose earliest phase is data integration; it supports the linking of existing research output from different studies across test systems, stressors, exposures and endpoints, with mechanistic knowledge and models; includes the derivative objects this produces.",
-   "Regulatory assessment": "Toxicology resources whose earliest phase is regulatory assessment; it supports the reporting of studies for regulatory submission and the identification and evaluation of toxicology research outputs for a specified regulatory question."
+   "Data generation": "Toxicology resources whose earliest phase is data generation (planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context).",
+   "Data integration": "Toxicology resources whose earliest phase is data integration (harmonising and combining research outputs across studies, test systems, stressors, exposures and endpoints, and linking these outputs to mechanistic knowledge and computational models).",
+   "Regulatory assessment": "Toxicology resources whose earliest phase is regulatory assessment (identifying, evaluating and reporting toxicological evidence and associated methods in relation to a specific regulatory question)."
   },
   "creatorLane": {
    "Made by wet-lab research": "Toxicology resources made by wet-lab research only.",
@@ -23236,7 +23236,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-12-23",
+ "datePublished": "2026-12-24",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -23444,7 +23444,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "c805fa9f31fd44bee11771c1637d4ba60e26701d7fc0e5439d36ddba688b6490"
+    "checksumValue": "81e2a00684d4389f6598a3fa7c0db471a5974b6c214e0f2e8119d1f653d6fc99"
    }
   }
  ],

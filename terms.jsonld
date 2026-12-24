@@ -34,7 +34,7 @@
    "dct:license": {
     "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
    },
-   "owl:versionInfo": "1.9.0",
+   "owl:versionInfo": "1.10.0",
    "rdfs:label": "Terms of the FAIR implementation ecosystem for toxicology"
   },
   {
@@ -190,7 +190,7 @@
     "schema:DefinedTerm",
     "skos:Concept"
    ],
-   "schema:description": "Supports the planning of individual toxicology studies, the recording of their results and study context (metadata, protocols, data processing) and the deposition of study-level datasets linked to that context.",
+   "schema:description": "planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context.",
    "schema:inDefinedTermSet": {
     "@id": "terms:phase-values"
    },
@@ -204,7 +204,7 @@
      "@id": "http://edamontology.org/topic_3077"
     }
    ],
-   "skos:definition": "Supports the planning of individual toxicology studies, the recording of their results and study context (metadata, protocols, data processing) and the deposition of study-level datasets linked to that context.",
+   "skos:definition": "planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context.",
    "skos:inScheme": {
     "@id": "terms:phase-values"
    },
@@ -216,7 +216,7 @@
     "schema:DefinedTerm",
     "skos:Concept"
    ],
-   "schema:description": "Supports the linking of existing research output from different studies across test systems, stressors, exposures and endpoints, with mechanistic knowledge and models; includes the derivative objects this produces.",
+   "schema:description": "harmonising and combining research outputs across studies, test systems, stressors, exposures and endpoints, and linking these outputs to mechanistic knowledge and computational models.",
    "schema:inDefinedTermSet": {
     "@id": "terms:phase-values"
    },
@@ -230,7 +230,7 @@
      "@id": "http://edamontology.org/topic_3366"
     }
    ],
-   "skos:definition": "Supports the linking of existing research output from different studies across test systems, stressors, exposures and endpoints, with mechanistic knowledge and models; includes the derivative objects this produces.",
+   "skos:definition": "harmonising and combining research outputs across studies, test systems, stressors, exposures and endpoints, and linking these outputs to mechanistic knowledge and computational models.",
    "skos:inScheme": {
     "@id": "terms:phase-values"
    },
@@ -242,13 +242,13 @@
     "schema:DefinedTerm",
     "skos:Concept"
    ],
-   "schema:description": "Supports the reporting of studies for regulatory submission and the identification and evaluation of toxicology research outputs for a specified regulatory question.",
+   "schema:description": "identifying, evaluating and reporting toxicological evidence and associated methods in relation to a specific regulatory question.",
    "schema:inDefinedTermSet": {
     "@id": "terms:phase-values"
    },
    "schema:name": "Regulatory assessment",
    "schema:termCode": "phase-regulatory-assessment",
-   "skos:definition": "Supports the reporting of studies for regulatory submission and the identification and evaluation of toxicology research outputs for a specified regulatory question.",
+   "skos:definition": "identifying, evaluating and reporting toxicological evidence and associated methods in relation to a specific regulatory question.",
    "skos:inScheme": {
     "@id": "terms:phase-values"
    },

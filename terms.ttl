@@ -15,7 +15,7 @@
 <https://w3id.org/fair-tox/terms> a owl:Ontology ;
     rdfs:label "Terms of the FAIR implementation ecosystem for toxicology" ;
     dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
-    owl:versionInfo "1.9.0" .
+    owl:versionInfo "1.10.0" .
 
 terms:deprecates a schema:DefinedTerm,
         skos:Concept ;
@@ -66,35 +66,35 @@ terms:maintained-active a schema:DefinedTerm,
 
 terms:phase-data-generation a schema:DefinedTerm,
         skos:Concept ;
-    schema:description "Supports the planning of individual toxicology studies, the recording of their results and study context (metadata, protocols, data processing) and the deposition of study-level datasets linked to that context." ;
+    schema:description "planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context." ;
     schema:inDefinedTermSet terms:phase-values ;
     schema:name "Data generation" ;
     schema:termCode "phase-data-generation" ;
     skos:closeMatch <http://edamontology.org/topic_3077>,
         <http://purl.obolibrary.org/obo/T4FS_0000108> ;
-    skos:definition "Supports the planning of individual toxicology studies, the recording of their results and study context (metadata, protocols, data processing) and the deposition of study-level datasets linked to that context." ;
+    skos:definition "planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context." ;
     skos:inScheme terms:phase-values ;
     skos:prefLabel "Data generation" .
 
 terms:phase-data-integration a schema:DefinedTerm,
         skos:Concept ;
-    schema:description "Supports the linking of existing research output from different studies across test systems, stressors, exposures and endpoints, with mechanistic knowledge and models; includes the derivative objects this produces." ;
+    schema:description "harmonising and combining research outputs across studies, test systems, stressors, exposures and endpoints, and linking these outputs to mechanistic knowledge and computational models." ;
     schema:inDefinedTermSet terms:phase-values ;
     schema:name "Data integration" ;
     schema:termCode "phase-data-integration" ;
     skos:closeMatch <http://edamontology.org/topic_3366>,
         <http://purl.obolibrary.org/obo/T4FS_0000487> ;
-    skos:definition "Supports the linking of existing research output from different studies across test systems, stressors, exposures and endpoints, with mechanistic knowledge and models; includes the derivative objects this produces." ;
+    skos:definition "harmonising and combining research outputs across studies, test systems, stressors, exposures and endpoints, and linking these outputs to mechanistic knowledge and computational models." ;
     skos:inScheme terms:phase-values ;
     skos:prefLabel "Data integration" .
 
 terms:phase-regulatory-assessment a schema:DefinedTerm,
         skos:Concept ;
-    schema:description "Supports the reporting of studies for regulatory submission and the identification and evaluation of toxicology research outputs for a specified regulatory question." ;
+    schema:description "identifying, evaluating and reporting toxicological evidence and associated methods in relation to a specific regulatory question." ;
     schema:inDefinedTermSet terms:phase-values ;
     schema:name "Regulatory assessment" ;
     schema:termCode "phase-regulatory-assessment" ;
-    skos:definition "Supports the reporting of studies for regulatory submission and the identification and evaluation of toxicology research outputs for a specified regulatory question." ;
+    skos:definition "identifying, evaluating and reporting toxicological evidence and associated methods in relation to a specific regulatory question." ;
     skos:inScheme terms:phase-values ;
     skos:prefLabel "Regulatory assessment" ;
     skos:relatedMatch <http://edamontology.org/topic_3394>,

@@ -510,9 +510,9 @@ qsardb,implements,fairprinc
 qsardb,implements,doi
 qsardb,implements,mdl_molfile_format
 qsardb,implements,smiles
-rdmkit,uses,bio_tools
 rdmkit,uses,tess
 rdmkit,uses,fairsharing
+rdmkit,uses,bio_tools
 rdmtox,extends,rdmkit
 readedtest,related_to,gd211
 readedtest,related_to,toxtemp

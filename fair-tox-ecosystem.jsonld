@@ -250,7 +250,7 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, subdomains and relations.",
- "version": "2.0.0",
+ "version": "2.1.0",
  "dateModified": "2026-12-28",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -2093,8 +2093,8 @@
    }
   },
   {
-   "@id": "https://w3id.org/fair-tox/dataset#bio_tools",
-   "identifier": "https://w3id.org/fair-tox/dataset#bio_tools",
+   "@id": "https://doi.org/10.25504/FAIRsharing.63520c",
+   "identifier": "https://doi.org/10.25504/FAIRsharing.63520c",
    "schemaType": "schema:CreativeWork",
    "key": "bio_tools",
    "name": "bio.tools",
@@ -2109,10 +2109,55 @@
    "url": "https://bio.tools",
    "description": "A registry of software and data services for the life sciences, supported by ELIXIR. Each entry has a persistent identifier and a structured description that uses terms of the EDAM ontology, which makes tools findable and comparable.",
    "maintained": "active",
+   "fairsharingRecord": {
+    "@id": "https://fairsharing.org/FAIRsharing.63520c",
+    "about": [
+     {
+      "@id": "http://purl.obolibrary.org/obo/NCIT_C15188",
+      "name": "Biomedical Science"
+     },
+     {
+      "@id": "http://purl.obolibrary.org/obo/NCIT_C16345",
+      "name": "Biology"
+     },
+     {
+      "@id": "http://purl.obolibrary.org/obo/NCIT_C17964",
+      "name": "Bioinformatics"
+     }
+    ]
+   },
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Enabling-Resource",
    "principles": [
     "F4"
-   ]
+   ],
+   "fairsharing": {
+    "id": 3300,
+    "doi": "10.25504/FAIRsharing.63520c",
+    "name": "bio.tools",
+    "registry": "Database",
+    "recordType": "repository",
+    "status": "ready",
+    "yearCreation": 2015,
+    "homepage": "https://bio.tools/",
+    "subjects": [
+     {
+      "iri": "http://purl.obolibrary.org/obo/NCIT_C15188",
+      "label": "Biomedical Science"
+     },
+     {
+      "iri": "http://purl.obolibrary.org/obo/NCIT_C16345",
+      "label": "Biology"
+     },
+     {
+      "iri": "http://purl.obolibrary.org/obo/NCIT_C17964",
+      "label": "Bioinformatics"
+     }
+    ],
+    "domains": [],
+    "inCollection": false,
+    "associations": [],
+    "retrieved": "2026-12-28"
+   }
   },
   {
    "@id": "https://w3id.org/fair-tox/dataset#biochementity",
@@ -20160,15 +20205,15 @@
    "fsrCategory": "https://w3id.org/fair/fip/terms/FAIR-Supporting-Resource",
    "qualifiedRelation": [
     {
-     "relation": "https://w3id.org/fair-tox/dataset#bio_tools",
-     "hadRole": "uses"
-    },
-    {
      "relation": "https://w3id.org/fair-tox/dataset#tess",
      "hadRole": "uses"
     },
     {
      "relation": "https://doi.org/10.25504/FAIRsharing.2abjs5",
+     "hadRole": "uses"
+    },
+    {
+     "relation": "https://doi.org/10.25504/FAIRsharing.63520c",
      "hadRole": "uses"
     }
    ]
@@ -24275,7 +24320,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "fe82d4043bd351b1902694ce50c9f58cc42342268577ef01a1ff1abdc0d7d5ea"
+    "checksumValue": "744df6fa4780e356597224ace028109bf2126ebed83fb42c9c583b89081ec062"
    }
   },
   {
@@ -24286,7 +24331,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "bedc55453c008facedeccf3b7225e626b0b56e18c6fd1b1679ca2fc6af7f0523"
+    "checksumValue": "893b7c53522028f2012507ace6409ec44155e23ba7413b9ac7326a8ea9e6b7c5"
    }
   },
   {
@@ -24297,7 +24342,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "baa576deceb1247aa0eea43ffcbf3192032e9586587ed978e0f8866ccec0d0cf"
+    "checksumValue": "549d877728be27c43403a0c5aeb34af13d2a5bc74736a9e1332ae53def681b58"
    }
   }
  ],

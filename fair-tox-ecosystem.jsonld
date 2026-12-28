@@ -110,7 +110,7 @@
    "@id": "schema:about",
    "@type": "@vocab",
    "@context": {
-    "Generic": "http://www.fairsharing.org/ontology/subject/SRAO_0000401",
+    "Domain-agnostic": "http://www.fairsharing.org/ontology/subject/SRAO_0000401",
     "Life Sciences": "http://aims.fao.org/aos/agrovoc/c_4318",
     "Toxicology": "http://purl.obolibrary.org/obo/NCIT_C17206"
    }
@@ -250,8 +250,8 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, subdomains and relations.",
- "version": "1.12.0",
- "dateModified": "2026-12-27",
+ "version": "2.0.0",
+ "dateModified": "2026-12-28",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
   "@type": "schema:CreativeWork",
@@ -658,9 +658,9 @@
    "Tool": "Software or service; FAIRsharing does not register these."
   },
   "origin": {
-   "Generic": "Infrastructure not specific to a research domain, including FAIR resources such as the FIP.",
+   "Domain-agnostic": "Infrastructure not specific to a research domain, including FAIR resources such as the FIP.",
    "Life Sciences": "Life-science infrastructure, not specific to toxicology, that toxicology uses.",
-   "Toxicology": "Made for toxicology, including toxicology instances of generic resources."
+   "Toxicology": "Made for toxicology, including toxicology instances of domain-agnostic resources."
   },
   "phase": {
    "Data generation": "planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context.",
@@ -673,7 +673,7 @@
    "Regulator": "Made by a regulatory agency or intergovernmental body, such as OECD, EFSA, ECHA or US EPA."
   },
   "lane": {
-   "Generic infrastructure": "Resources not specific to a research domain.",
+   "Domain-agnostic infrastructure": "Resources not specific to a research domain.",
    "Life sciences infrastructure": "Life-science resources, not specific to toxicology, that toxicology uses.",
    "Data generation": "Toxicology resources whose earliest phase is data generation (planning, conducting and documenting individual studies, and depositing the resulting data with their scientific context).",
    "Data integration": "Toxicology resources whose earliest phase is data integration (harmonising and combining research outputs across studies, test systems, stressors, exposures and endpoints, and linking these outputs to mechanistic knowledge and computational models).",
@@ -4129,7 +4129,7 @@
     "https://w3id.org/fair/fip/terms/Semantic-model",
     "https://w3id.org/fair/fip/terms/Structured-vocabulary"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "1991-05-06",
    "dateSource": "https://eur-lex.europa.eu/eli/reco/1991/337/oj",
    "creator": "European Commission; euroCRIS",
@@ -5480,7 +5480,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/FAIR-Practice"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2020",
    "dateSource": "https://doi.org/10.1038/s41597-023-02166-3",
    "creator": "FAIRplus / ELIXIR",
@@ -6121,7 +6121,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Editor"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2016-12-20",
    "dateSource": "https://github.com/ds-wizard/legacy-wizard/commit/f057bc0f9af7d2947273f8747c312a9b211a6f4f",
    "url": "https://ds-wizard.org/",
@@ -6151,7 +6151,7 @@
     "https://w3id.org/fair/fip/terms/Provenance-model",
     "https://w3id.org/fair/fip/terms/Semantic-model"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "2011-01-24",
    "dateSource": "https://doi.org/10.5438/0001",
    "creator": "DataCite",
@@ -6501,7 +6501,7 @@
     "https://w3id.org/fair/fip/terms/Identifier-service",
     "https://w3id.org/fair/fip/terms/Metadata-data-linking-schema"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "1997-10",
    "dateSource": "https://web.archive.org/web/19980204120927/http://www.doi.org:80/",
    "creator": "International DOI Foundation",
@@ -6630,7 +6630,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2008-03-20",
    "dateSource": "https://web.archive.org/web/20080516181545/http://datadryad.org/",
    "creator": "National Evolutionary Synthesis Center (NESCent); Dryad",
@@ -10869,7 +10869,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2022",
    "dateSource": "https://web.archive.org/web/20221025092955/https://fairconnect.pro/",
    "creator": "GO FAIR Foundation and IOS Press (now Sage), with CODATA, DTL and Health-RI",
@@ -11010,7 +11010,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/FAIR-Practice"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "datePublished": "2016-03-15",
    "dateSource": "https://doi.org/10.1038/sdata.2016.18",
    "creator": "FORCE11 (Wilkinson et al. 2016)",
@@ -11072,7 +11072,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2011",
    "dateSource": "https://doi.org/10.1093/database/baw075",
    "creator": "University of Oxford (FAIRsharing team)",
@@ -11261,7 +11261,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2011-01-12",
    "dateSource": "https://web.archive.org/web/20110116044659/http://figshare.com/figblog/2011/01/12/figshare-alpha-release",
    "url": "https://figshare.com/",
@@ -11362,7 +11362,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Editor"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2020",
    "dateSource": "https://doi.org/10.1007/978-3-030-65847-2_13",
    "creator": "GO FAIR Foundation / Data Stewardship Wizard team (CTU Prague) / KnowledgePixels (Tobias Kuhn)",
@@ -11400,7 +11400,7 @@
     "https://w3id.org/fair/fip/terms/FAIR-Analysis-Service",
     "https://w3id.org/fair/fip/terms/FAIR-Visualization-Service"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2024",
    "dateSource": "https://github.com/knowledgepixels/fip-matrix",
    "creator": "https://orcid.org/0000-0001-5185-8208",
@@ -11431,7 +11431,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/FAIR-Implementation-Profile"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2020",
    "dateSource": "https://web.archive.org/web/20200811221637/https://www.go-fair.org/how-to-go-fair/fair-implementation-profile/",
    "creator": "GO FAIR Foundation",
@@ -11612,7 +11612,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Communication-protocol"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "datePublished": "1971-04",
    "dateSource": "https://www.rfc-editor.org/info/rfc114",
    "creator": "ARPANET Network Working Group; IETF",
@@ -11647,7 +11647,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Validation-Service"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2020-10-02",
    "dateSource": "https://doi.org/10.5281/zenodo.4063720",
    "creator": "PANGAEA (FAIRsFAIR)",
@@ -12471,7 +12471,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2018-09-05",
    "dateSource": "https://blog.google/products/search/making-it-easier-discover-datasets/",
    "url": "https://datasetsearch.research.google.com/",
@@ -12497,7 +12497,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2007",
    "dateSource": "https://web.archive.org/web/20070704082227/http://dvn.iq.harvard.edu/dvn/%3bjsessionid%3d04ef82c2ae4a9c0142f6f2249af5",
    "creator": "Institute for Quantitative Social Science (IQSS), Harvard University, with Harvard Library and Harvard University Information Technology",
@@ -12692,7 +12692,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Communication-protocol"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "datePublished": "1991",
    "dateSource": "https://www.w3.org/Protocols/HTTP/AsImplemented.html",
    "creator": "CERN; IETF",
@@ -12728,7 +12728,7 @@
     "https://w3id.org/fair/fip/terms/Authentication-and-authorization-service",
     "https://w3id.org/fair/fip/terms/Communication-protocol"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "1994-12-15",
    "dateSource": "https://ksi.cpsc.ucalgary.ca/archives/WWW-TALK/www-talk-1994q4/1135.html",
    "creator": "Netscape Communications; IETF",
@@ -14436,7 +14436,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Knowledge-representation-language"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "2014-01-16",
    "dateSource": "https://www.w3.org/TR/2014/REC-json-ld-20140116/",
    "creator": "W3C",
@@ -14517,7 +14517,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/FAIR-Practice"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "subdomains": [
     "computational and predictive toxicology"
    ],
@@ -16460,7 +16460,7 @@
     "https://w3id.org/fair/fip/terms/Editor",
     "https://w3id.org/fair/fip/terms/FAIR-Visualization-Service"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2020-02-24",
    "dateSource": "https://github.com/knowledgepixels/nanodash/releases/tag/nanobench-1.0",
    "creator": "Knowledge Pixels",
@@ -16547,7 +16547,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Knowledge-representation-language"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "datePublished": "2009-10-20",
    "dateSource": "https://ceur-ws.org/Vol-523/",
    "creator": "Concept Web Alliance / NBIC",
@@ -16892,7 +16892,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Authentication-and-authorization-service"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "2007-12-04",
    "dateSource": "https://oauth.net/core/1.0/",
    "creator": "OAuth community; IETF",
@@ -17810,7 +17810,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "date": "2010-01-16",
    "dateSource": "https://web.archive.org/web/20100116112958/http://www.openaire.eu:80/",
    "url": "https://www.openaire.eu/",
@@ -18059,7 +18059,7 @@
     "https://w3id.org/fair/fip/terms/Identifier-service",
     "https://w3id.org/fair/fip/terms/Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2012-10-16",
    "dateSource": "https://web.archive.org/web/20130314163418/http://about.orcid.org/news/2012/10/16/orcid-launches-registry",
    "creator": "ORCID",
@@ -18170,7 +18170,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2012",
    "dateSource": "https://www.cos.io/timeline?hsCtaTracking=be7a2018-3932-4b64-b3c3-8af7c8706762%7C491c02e9-7f53-4c68-b8a0-0acb6ad54462",
    "creator": "Center for Open Science",
@@ -18259,7 +18259,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Knowledge-representation-language"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "2004-02-10",
    "dateSource": "https://www.w3.org/TR/2004/REC-owl-features-20040210/",
    "creator": "W3C",
@@ -19775,7 +19775,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Identifier-service"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2012-10-29",
    "dateSource": "https://www.wikidata.org/w/index.php?title=Q1&dir=prev&action=history",
    "creator": "Wikimedia Deutschland; Wikimedia Foundation",
@@ -20078,7 +20078,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Knowledge-representation-language"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "1999-02-22",
    "dateSource": "https://www.w3.org/TR/1999/REC-rdf-syntax-19990222/",
    "creator": "W3C",
@@ -20150,7 +20150,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/FAIR-Practice"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2021-03-31",
    "dateSource": "https://doi.org/10.5281/zenodo.5110072",
    "creator": "ELIXIR",
@@ -20504,7 +20504,7 @@
     "https://w3id.org/fair/fip/terms/Identifier-service",
     "https://w3id.org/fair/fip/terms/Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2019-01",
    "dateSource": "https://ror.org/about/history/",
    "creator": "California Digital Library; Crossref; DataCite",
@@ -20902,7 +20902,7 @@
     "https://w3id.org/fair/fip/terms/Metadata-schema",
     "https://w3id.org/fair/fip/terms/Structured-vocabulary"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2011-06-02",
    "dateSource": "https://developers.google.com/search/blog/2011/06/introducing-schemaorg-search-engines",
    "url": "https://schema.org/",
@@ -21291,7 +21291,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Communication-protocol"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "2008-01-15",
    "dateSource": "https://www.w3.org/TR/2008/REC-rdf-sparql-query-20080115/",
    "creator": "W3C",
@@ -21385,7 +21385,7 @@
     "https://w3id.org/fair/fip/terms/Data-usage-license",
     "https://w3id.org/fair/fip/terms/Structured-vocabulary"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2010-08-01",
    "dateSource": "https://web.archive.org/web/20110128200808/spdx.org/licenses",
    "creator": "Linux Foundation",
@@ -23438,7 +23438,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2012-10-29",
    "dateSource": "https://www.wikidata.org/w/index.php?title=Q1&dir=prev&action=history",
    "creator": "Wikimedia Deutschland; Wikimedia Foundation",
@@ -23698,7 +23698,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Domain-Specific-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2020",
    "dateSource": "https://doi.org/10.1038/s41597-025-04786-3",
    "creator": "ELIXIR; University of Manchester",
@@ -23835,7 +23835,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Knowledge-representation-language"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateAdopted": "2001-05-02",
    "dateSource": "https://www.w3.org/TR/2001/REC-xmlschema-1-20010502/",
    "creator": "W3C",
@@ -23907,7 +23907,7 @@
    "fsrType": [
     "https://w3id.org/fair/fip/terms/Generalist-Registry"
    ],
-   "origin": "Generic",
+   "origin": "Domain-agnostic",
    "dateReleased": "2013-05-08",
    "dateSource": "https://sciencenode.org/feature/cern-and-openaireplus-launch-new-european-research-repository.php",
    "url": "https://zenodo.org/",
@@ -24083,7 +24083,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-12-27",
+ "datePublished": "2026-12-28",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -24137,7 +24137,7 @@
    "@type": "schema:PropertyValue",
    "name": "origin",
    "propertyID": "http://schema.org/about",
-   "description": "Where the resource comes from, what it was made for: generic FAIR, generic life science or toxicology infrastructure."
+   "description": "Where the resource comes from, what it was made for: domain-agnostic, life science or toxicology infrastructure."
   },
   {
    "@type": "schema:PropertyValue",
@@ -24275,7 +24275,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "0653cd876a7d0ab0eca121a4cd462be9e04d9db51b22dbf3a7b0234e37610422"
+    "checksumValue": "fe82d4043bd351b1902694ce50c9f58cc42342268577ef01a1ff1abdc0d7d5ea"
    }
   },
   {
@@ -24297,7 +24297,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "f389abe4f6031a9a28d5f162c8626a38e551751420a3375a7035c41ee1f402fe"
+    "checksumValue": "baa576deceb1247aa0eea43ffcbf3192032e9586587ed978e0f8866ccec0d0cf"
    }
   }
  ],
@@ -24320,6 +24320,6 @@
     "name": "ELIXIR"
    }
   },
-  "sdDatePublished": "2026-12-27"
+  "sdDatePublished": "2026-12-28"
  }
 }

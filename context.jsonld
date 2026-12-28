@@ -110,7 +110,7 @@
    "@id": "schema:about",
    "@type": "@vocab",
    "@context": {
-    "Generic": "http://www.fairsharing.org/ontology/subject/SRAO_0000401",
+    "Domain-agnostic": "http://www.fairsharing.org/ontology/subject/SRAO_0000401",
     "Life Sciences": "http://aims.fao.org/aos/agrovoc/c_4318",
     "Toxicology": "http://purl.obolibrary.org/obo/NCIT_C17206"
    }

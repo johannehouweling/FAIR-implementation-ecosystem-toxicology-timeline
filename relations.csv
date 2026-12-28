@@ -18,6 +18,7 @@ aophelp_2025,uses,aopwiki
 aophelp_2025,uses,wikipathways
 aopnet,related_to,aopwiki
 aopo,related_to,aopwiki
+aopo,extends,obi
 aopwiki,related_to,aop_ec
 aopwiki,uses,aop_wiki_id
 aopwiki,implements,aopdevhandbook
@@ -432,6 +433,7 @@ nanopub,related_to,orcid
 nanopub,extends,rdf
 nsdi,extends,enm_db
 oauth,extends,http
+obo,related_to,pbpko
 obo,implements,obi
 obo,implements,uberon
 obo,implements,clo
@@ -480,7 +482,15 @@ owl,related_to,xmls
 owl,related_to,rdf
 parcfip,uses,fip_wizard
 parcfip,implements,fipwiz
+pbk,uses,pbpko
+pbk,uses,chebi
 pbk,profiles,sbml
+pbk,uses,miriam
+pbpko,extends,obi
+pbpko,related_to,uberon
+pbpko,extends,go
+pbpko,related_to,sbml
+pbpko,implements,owl
 portail_substances_chimiques_psc,related_to,inchi
 pride,related_to,ensembl
 pride,implements,doi
@@ -500,6 +510,9 @@ qsardb,implements,fairprinc
 qsardb,implements,doi
 qsardb,implements,mdl_molfile_format
 qsardb,implements,smiles
+rdmkit,uses,bio_tools
+rdmkit,uses,tess
+rdmkit,uses,fairsharing
 rdmtox,extends,rdmkit
 readedtest,related_to,gd211
 readedtest,related_to,toxtemp

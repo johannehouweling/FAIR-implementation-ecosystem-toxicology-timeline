@@ -249,8 +249,8 @@
  "@type": "schema:Dataset",
  "name": "FAIR implementation ecosystem for toxicology",
  "description": "Standards, databases, policies and tools used in toxicology, each typed as a FAIR-Enabling Resource or another FAIR Supporting Resource, curated by the ELIXIR Toxicology Community together with the FAIRsharing Toxicology collection, with first publication dates, FAIRsharing types, lifecycle phases, subdomains and relations.",
- "version": "2.2.0",
- "dateModified": "2026-12-29",
+ "version": "2.3.0",
+ "dateModified": "2026-12-31",
  "license": {
   "@id": "https://creativecommons.org/licenses/by-sa/4.0/",
   "@type": "schema:CreativeWork",
@@ -585,7 +585,7 @@
     "fic": "http://purl.org/np/RAoZsfUhNx4sYz-IXfsp1xPBH1-YgTGtHpp3BbMQtWHJg#PARCToxicology",
     "created": "2026-09-07T12:48:22Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-30",
+    "retrieved": "2026-12-31",
     "declarations": 74,
     "noChoice": [
      "A1.2-MD",
@@ -616,7 +616,7 @@
     "fic": "http://purl.org/np/RAgsbUg4xWCe6Jgjm6aDAiHiRqb4U6PYbrRvqO3PrDxTk#FAIR-AOPs",
     "created": "2025-07-14T13:50:02Z",
     "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrieved": "2026-12-30",
+    "retrieved": "2026-12-31",
     "declarations": 13,
     "noChoice": [
      "A1.2-D",
@@ -1385,8 +1385,7 @@
     "Regulator"
    ],
    "subdomains": [
-    "AOP-based mechanistic knowledge",
-    "computational and predictive toxicology"
+    "AOP-based mechanistic knowledge"
    ],
    "dateReleased": "2014-09-28",
    "dateSource": "https://web.archive.org/web/20150924160559/https://aopkb.org/aopwiki/index.php/Release_Notes",
@@ -16536,6 +16535,9 @@
    "creatorType": [
     "In silico research"
    ],
+   "subdomains": [
+    "nanotoxicology"
+   ],
    "datePublished": "2020-10-13",
    "dateSource": "https://www.mdpi.com/2079-4991/10/10/2017",
    "contactPoint": [
@@ -21923,7 +21925,7 @@
    "identifier": "https://w3id.org/fair-tox/dataset#tggates",
    "schemaType": "schema:CreativeWork",
    "key": "tggates",
-   "name": "Open Toxicogenomics Project-Genomics Assisted Toxicity Evaluation system",
+   "name": "NIBIOHN Open Toxicogenomics Project-Genomics Assisted Toxicity Evaluation system",
    "shortName": "Open TG-GATEs",
    "alternateName": [
     "Open TG-GATEs"
@@ -23655,7 +23657,6 @@
     "In silico research"
    ],
    "subdomains": [
-    "toxicogenomics",
     "AOP-based mechanistic knowledge"
    ],
    "datePublished": "2018-12-21",
@@ -24084,7 +24085,7 @@
   "propertyID": "https://registry.identifiers.org/registry/doi"
  },
  "url": "https://johannehouweling.github.io/FAIR-implementation-ecosystem-toxicology-timeline/",
- "datePublished": "2026-12-29",
+ "datePublished": "2026-12-31",
  "temporalCoverage": "1960/2026",
  "wasDerivedFrom": [
   "https://doi.org/10.25504/FAIRsharing.f60a10",
@@ -24276,7 +24277,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "15ae2285c49150080acf998ec66debc43361f9c1618647b18cfce03e71fcbfd7"
+    "checksumValue": "c04ff744551090dfc255b88a611d977b470c862ed820810d42fb62f12ee85c7c"
    }
   },
   {
@@ -24298,7 +24299,7 @@
    "checksum": {
     "@type": "spdx:Checksum",
     "algorithm": "SHA-256",
-    "checksumValue": "cc1ff3f0f4875bf3c42b5bc72a8254a3db283b765c5f41989c1f1e4c8231432a"
+    "checksumValue": "811cfd887a15cd24c9653fa0abcf8e46677bce56060d867e8bee94a9a4e90e4d"
    }
   }
  ],
@@ -24321,6 +24322,6 @@
     "name": "ELIXIR"
    }
   },
-  "sdDatePublished": "2026-12-29"
+  "sdDatePublished": "2026-12-31"
  }
 }
